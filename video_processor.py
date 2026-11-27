@@ -7,7 +7,7 @@ import pandas as pd
 import mediapipe as mp
 from scipy.signal import find_peaks, savgol_filter
 
-# Inicialización compatible con MediaPipe 0.10.14
+# Inicializacion compatible con MediaPipe 0.10.14
 mp_pose = mp.solutions.pose  # type: ignore
 mp_drawing = mp.solutions.drawing_utils  # type: ignore
 mp_drawing_styles = mp.solutions.drawing_styles  # type: ignore
@@ -379,13 +379,119 @@ def process_video_and_extract_csv(
     return df, final_skeleton_path, final_overlay_path
 
 
+def _calcular_angulo_codo(a, b, c):
+    ba = a - b
+    bc = c - b
+    denom = (np.linalg.norm(ba, axis=1) * np.linalg.norm(bc, axis=1)) + 1e-6
+    cos_ang = np.sum(ba * bc, axis=1) / denom
+    return np.degrees(np.arccos(np.clip(cos_ang, -1.0, 1.0)))
+
+
 def detectar_repeticiones(df_raw, ejercicio):
-    """
-    Analiza las coordenadas Y para detectar repeticiones.
-    Incluye aislamiento de la fase activa (detectando quietud)
-    y corrección de bordes para repeticiones reales.
-    """
-    landmark_ref = 12 if ejercicio in ["sentadilla", "peso muerto"] else 16
+    ej = (ejercicio or "").strip().lower()
+
+    # =========================================================================
+    # RAMA 1: CURL DE BÍCEPS Y PRESS DE BANCA (por ángulo de codo 12-14-16)
+    # =========================================================================
+    if ej in ["curl biceps", "press banca"]:
+        fps = 30.0
+        piv = df_raw.pivot_table(
+            index="frame", columns="landmark_id", values=["x", "y"]
+        ).sort_index()
+        if len(piv) < 15:
+            return []
+
+        frames = piv.index.to_numpy(dtype=int)
+
+        def get_pt(lm_id):
+            if ("x", lm_id) in piv.columns and ("y", lm_id) in piv.columns:
+                arr = np.column_stack(
+                    [piv[("x", lm_id)].to_numpy(), piv[("y", lm_id)].to_numpy()]
+                )
+                return pd.DataFrame(arr).bfill().ffill().fillna(0).to_numpy()
+            return np.zeros((len(piv), 2))
+
+        ang_codo = _calcular_angulo_codo(get_pt(12), get_pt(14), get_pt(16))
+
+        # Curl: empieza extendido (valle) -> sube flexionado (pico) -> baja extendido (valle)
+        # Press banca: empieza en pecho flexionado (valle) -> sube extendido (pico) -> baja al pecho (valle)
+        señal_cruda = -ang_codo if ej == "curl biceps" else ang_codo
+
+        window_length = min(
+            11, len(señal_cruda) - 1 if len(señal_cruda) % 2 == 0 else len(señal_cruda)
+        )
+        señal_smooth = (
+            savgol_filter(señal_cruda, window_length=window_length, polyorder=3)
+            if window_length >= 3
+            else señal_cruda.copy()
+        )
+
+        rango = float(np.max(señal_smooth) - np.min(señal_smooth))
+        if rango < 25.0:
+            return []
+
+        prominencia = max(18.0, rango * 0.28)
+        distancia = max(10, int(fps * 0.55))
+        min_frames_rep = max(12, int(fps * 0.50))
+        max_ventana_borde = int(fps * 2.5)
+
+        picos, _ = find_peaks(señal_smooth, prominence=prominencia, distance=distancia)
+        valles, _ = find_peaks(
+            -señal_smooth, prominence=prominencia * 0.55, distance=distancia
+        )
+
+        if len(picos) == 0:
+            return []
+
+        candidatas = []
+        amplitudes = []
+
+        for pico in picos:
+            limite_izq = max(0, pico - max_ventana_borde)
+            valles_antes = valles[(valles < pico) & (valles >= limite_izq)]
+            idx_inicio = (
+                int(valles_antes[-1])
+                if len(valles_antes) > 0
+                else int(limite_izq + np.argmin(señal_smooth[limite_izq : pico + 1]))
+            )
+
+            limite_der = min(len(señal_smooth) - 1, pico + max_ventana_borde)
+            valles_despues = valles[(valles > pico) & (valles <= limite_der)]
+            if len(valles_despues) > 0:
+                idx_fin = int(valles_despues[0])
+            elif pico < limite_der - 2:
+                idx_fin = int(pico + np.argmin(señal_smooth[pico : limite_der + 1]))
+            else:
+                continue
+
+            if idx_fin <= idx_inicio or (idx_fin - idx_inicio) < min_frames_rep:
+                continue
+
+            subida = float(señal_smooth[pico] - señal_smooth[idx_inicio])
+            bajada = float(señal_smooth[pico] - señal_smooth[idx_fin])
+            amp_rep = min(subida, bajada)
+
+            if subida < prominencia * 0.65 or bajada < prominencia * 0.65:
+                continue
+
+            frame_inicio = int(frames[idx_inicio])
+            frame_fin = int(frames[idx_fin])
+            if frame_fin > frame_inicio:
+                candidatas.append((frame_inicio, frame_fin, amp_rep))
+                amplitudes.append(amp_rep)
+
+        if not candidatas:
+            return []
+
+        umbral_amp = float(np.median(amplitudes)) * 0.60
+        return [(f_ini, f_fin) for f_ini, f_fin, amp in candidatas if amp >= umbral_amp]
+
+    # =========================================================================
+    # RAMA 2: SENTADILLA Y PESO MUERTO (tu implementación original + rescate 1ra rep)
+    # =========================================================================
+    landmark_ref = (
+        12 if ej in ["sentadilla", "peso muerto", "peso muerto rumano"] else 16
+    )
 
     datos = df_raw[df_raw["landmark_id"] == landmark_ref].sort_values("frame")
     y_vals = datos["y"].values
@@ -437,11 +543,17 @@ def detectar_repeticiones(df_raw, ejercicio):
         inicio_idx = 0
         fin_idx = len(y_smooth) - 1
 
+    # Retroceder inicio_idx hasta el punto más alto (mínimo y_smooth) en los 25 frames previos
+    # para capturar el instante exacto de pie antes de empezar la 1ra bajada
+    ventana_retroceso = max(0, inicio_idx - 25)
+    if inicio_idx > ventana_retroceso:
+        inicio_idx = int(ventana_retroceso + np.argmin(y_smooth[ventana_retroceso : inicio_idx + 1]))
+
     # --- 2. RECORTAR SEÑAL A LA FASE ACTIVA ---
     señal_analisis = y_smooth[inicio_idx : fin_idx + 1]
     frames_activos = frames[inicio_idx : fin_idx + 1]
 
-    if ejercicio in ["sentadilla", "peso muerto"]:
+    if ej in ["sentadilla", "peso muerto", "peso muerto rumano"]:
         señal_analisis = -señal_analisis
         prominencia = 0.015
     else:
@@ -456,6 +568,13 @@ def detectar_repeticiones(df_raw, ejercicio):
     picos_idx = picos_idx_mod - 1
     picos_idx = picos_idx[(picos_idx >= 0) & (picos_idx < len(señal_analisis))]
 
+    # Asegurar que el inicio de la 1ra rep (cuando está de pie arriba) esté incluido si el primer
+    # pico detectado quedó después de la primera bajada completa (> 20 frames)
+    if len(picos_idx) > 0 and picos_idx[0] > 20:
+        caida_inicial = float(señal_analisis[0] - np.min(señal_analisis[: picos_idx[0]]))
+        if caida_inicial >= prominencia:
+            picos_idx = np.insert(picos_idx, 0, 0)
+
     repeticiones = []
     for i in range(len(picos_idx) - 1):
         frame_inicio = frames_activos[picos_idx[i]]
@@ -463,4 +582,3 @@ def detectar_repeticiones(df_raw, ejercicio):
         repeticiones.append((frame_inicio, frame_fin))
 
     return repeticiones
-

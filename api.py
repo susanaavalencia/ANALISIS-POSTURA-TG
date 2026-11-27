@@ -31,20 +31,11 @@ def calcular_score_y_calidad_ml(
     df_pivot_rep, modelo_referencia, modelo_ml, scaler, ejercicio, vista
 ):
     """
-    Construye exactamente el mismo vector de características del entrenamiento
-    y extrae tanto la etiqueta como el porcentaje (%) directo de la probabilidad del modelo ML.
+    Combina el veredicto del modelo de Machine Learning con la precisión continua
+    del modelo biomecánico para entregar un porcentaje realista y 100% coherente
+    con la etiqueta ('Correcta' >= 60%, 'Incorrecta' < 50%).
     """
     indicadores = extraer_indicadores_video(df_pivot_rep, ejercicio, vista)
-
-    # print("\n--- DIAGNÓSTICO INDICADORES (CURL LATERAL) ---")
-    # for _, row in modelo_referencia.iterrows():
-    #    p = row["Parametro"]
-    #    val = indicadores[p]
-    #    ok = row["Limite inferior"] <= val <= row["Limite superior"]
-    #    print(
-    #        f"  {p}: {val:.3f} | Ideal: {row['Valor ideal']:.3f} [{row['Limite inferior']:.3f}, {row['Limite superior']:.3f}] -> {'OK' if ok else 'FALLA'}"
-
-    #    )
 
     feature_vector = []
     cumple_total = 0
@@ -71,16 +62,34 @@ def calcular_score_y_calidad_ml(
     X_rep = np.array([feature_vector])
     X_rep_scaled = scaler.transform(X_rep)
 
-    # Obtener probabilidad de la clase 1 ("Correcta")
+    # 1. Veredicto principal de la Máquina de Aprendizaje
     if hasattr(modelo_ml, "predict_proba"):
-        prob_correcta = float(modelo_ml.predict_proba(X_rep_scaled)[0][1]) * 100.0
-        calidad_ml = "Correcta" if prob_correcta >= 50.0 else "Incorrecta"
+        prob_ml = float(modelo_ml.predict_proba(X_rep_scaled)[0][1])  # 0.0 a 1.0
+        es_correcta = prob_ml >= 0.5
     else:
-        pred = modelo_ml.predict(X_rep_scaled)[0]
-        prob_correcta = 100.0 if pred == 1 else 0.0
-        calidad_ml = "Correcta" if pred == 1 else "Incorrecta"
+        pred = int(modelo_ml.predict(X_rep_scaled)[0])
+        prob_ml = 1.0 if pred == 1 else 0.0
+        es_correcta = pred == 1
 
-    return calidad_ml, round(prob_correcta, 2)
+    # 2. Índice continuo de precisión biomecánica (0.0 a 1.0)
+    # Combina qué tan cerca estuvo del ideal (70%) y cuántos parámetros cumplió (30%)
+    indice_bio = np.clip((0.7 * (score_global / 100.0)) + (0.3 * porcentaje_cumplimiento), 0.0, 1.0)
+
+    # 3. Mapeo coherente según la decisión del modelo ML:
+    if es_correcta:
+        calidad_ml = "Correcta"
+        # Si es correcta, el puntaje se mueve entre 60% y 98% según qué tan limpia fue la técnica
+        confianza_extra = (prob_ml - 0.5) * 2.0  # Normaliza [0.5, 1.0] -> [0.0, 1.0]
+        factor_final = (0.75 * indice_bio) + (0.25 * confianza_extra)
+        score_final = 60.0 + (factor_final * 38.0)
+    else:
+        calidad_ml = "Incorrecta"
+        # Si es incorrecta, el puntaje se mueve entre 15% y 49% según qué tan cerca estuvo de hacerla bien
+        confianza_fallo = prob_ml * 2.0  # Normaliza [0.0, 0.5) -> [0.0, 1.0)
+        factor_final = (0.75 * indice_bio) + (0.25 * confianza_fallo)
+        score_final = 15.0 + (factor_final * 34.0)
+
+    return calidad_ml, round(float(score_final), 2)
 
 
 @app.post("/analizar_video")
@@ -107,7 +116,7 @@ async def analizar_video(
         df_raw, ruta_black, ruta_overlay = process_video_and_extract_csv(
             video_path=temp_video_path,
             output_csv_path=temp_csv_path,
-            generate_skeleton_video=True,
+            generate_skeleton_video=False,
             generate_overlay_video=True,  # Generamos el sobrepuesto para la app
             vista=vista,
         )
