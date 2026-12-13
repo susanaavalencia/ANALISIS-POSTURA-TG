@@ -1,5 +1,6 @@
 # video_processor.py
 import cv2
+import time
 import os
 import subprocess
 import numpy as np
@@ -48,6 +49,7 @@ def process_video_and_extract_csv(
     generate_skeleton_video=False,
     generate_overlay_video=False,
     vista="lateral",
+    aplicar_realce=True,
 ):
     video_name = os.path.basename(video_path)
 
@@ -244,6 +246,7 @@ def process_video_and_extract_csv(
     landmarks_data = []
     frame_idx = 0
     real_frame_idx = 0
+    tiempo_realce_seg = 0.0
 
     with mp_pose.Pose(
         static_image_mode=False,
@@ -274,7 +277,13 @@ def process_video_and_extract_csv(
             else:
                 frame_ia = frame_original
 
-            frame_rgb = cv2.cvtColor(frame_ia, cv2.COLOR_BGR2RGB)
+            if aplicar_realce:
+                t0_realce = time.perf_counter()
+                frame_rgb = preprocess_frame(frame_ia)
+                tiempo_realce_seg += time.perf_counter() - t0_realce
+            else:
+                frame_rgb = cv2.cvtColor(frame_ia, cv2.COLOR_BGR2RGB)
+
             results = pose.process(frame_rgb)
 
             if generate_overlay_video:
@@ -376,7 +385,7 @@ def process_video_and_extract_csv(
     if output_csv_path and not df.empty:
         df.to_csv(output_csv_path, index=False)
 
-    return df, final_skeleton_path, final_overlay_path
+    return df, final_skeleton_path, final_overlay_path, tiempo_realce_seg, frame_idx
 
 
 def _calcular_angulo_codo(a, b, c):
