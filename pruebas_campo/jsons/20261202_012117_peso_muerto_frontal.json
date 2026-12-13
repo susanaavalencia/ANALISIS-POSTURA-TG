@@ -1,0 +1,224 @@
+{
+  "video_url": "http://100.64.23.48:8000/static/video_in_dfeecf8f_Postura_Overlay.mp4",
+  "video_url_negro": "http://100.64.23.48:8000/None",
+  "repeticiones": [
+    {
+      "rep_num": 1,
+      "inicio_seg": 0.13,
+      "fin_seg": 3.4,
+      "calidad": "Incorrecta",
+      "score": 36.71,
+      "recomendaciones": [
+        {
+          "Parametro": "simetria_rodillas",
+          "Recomendacion": "Una rodilla colapsa más que la otra (valgo asimétrico). Evite compensaciones y empuje hacia afuera."
+        },
+        {
+          "Parametro": "max_asimetria_piernas",
+          "Recomendacion": "Está apoyando más peso en una pierna. Distribuya la carga de forma equilibrada."
+        },
+        {
+          "Parametro": "simetria_hombros",
+          "Recomendacion": "Existe un desbalance notable entre los hombros. Verifique que su agarre sea simétrico y el peso (barra o mancuernas) esté nivelado."
+        },
+        {
+          "Parametro": "simetria_caderas",
+          "Recomendacion": "Su cadera se está desplazando hacia un lado. Mantenga una posición simétrica de la pelvis."
+        }
+      ]
+    },
+    {
+      "rep_num": 2,
+      "inicio_seg": 3.4,
+      "fin_seg": 7.0,
+      "calidad": "Correcta",
+      "score": 81.48,
+      "recomendaciones": [
+        {
+          "Parametro": "max_inclinacion_hombros",
+          "Recomendacion": "Torso estable."
+        },
+        {
+          "Parametro": "simetria_rodillas",
+          "Recomendacion": "Una rodilla rotó imperceptiblemente. Mantenga la tensión en ambas por igual."
+        }
+      ]
+    },
+    {
+      "rep_num": 3,
+      "inicio_seg": 7.0,
+      "fin_seg": 10.87,
+      "calidad": "Correcta",
+      "score": 77.57,
+      "recomendaciones": [
+        {
+          "Parametro": "max_inclinacion_hombros",
+          "Recomendacion": "Torso estable."
+        },
+        {
+          "Parametro": "max_asimetria_piernas",
+          "Recomendacion": "Existe una levísima diferencia en la distribución del peso entre los pies."
+        }
+      ]
+    },
+    {
+      "rep_num": 4,
+      "inicio_seg": 10.87,
+      "fin_seg": 14.1,
+      "calidad": "Correcta",
+      "score": 82.32,
+      "recomendaciones": [
+        {
+          "Parametro": "simetria_rodillas",
+          "Recomendacion": "Una rodilla rotó imperceptiblemente. Mantenga la tensión en ambas por igual."
+        },
+        {
+          "Parametro": "max_inclinacion_hombros",
+          "Recomendacion": "Torso estable."
+        }
+      ]
+    },
+    {
+      "rep_num": 5,
+      "inicio_seg": 14.1,
+      "fin_seg": 18.1,
+      "calidad": "Correcta",
+      "score": 83.61,
+      "recomendaciones": [
+        {
+          "Parametro": "max_asimetria_piernas",
+          "Recomendacion": "Existe una levísima diferencia en la distribución del peso entre los pies."
+        },
+        {
+          "Parametro": "simetria_rodillas",
+          "Recomendacion": "Una rodilla rotó imperceptiblemente. Mantenga la tensión en ambas por igual."
+        }
+      ]
+    },
+    {
+      "rep_num": 6,
+      "inicio_seg": 18.1,
+      "fin_seg": 21.8,
+      "calidad": "Incorrecta",
+      "score": 26.3,
+      "recomendaciones": [
+        {
+          "Parametro": "max_dif_altura_manos",
+          "Recomendacion": "Una mano empuja o tira por encima de la otra. Mantenga ambas a la misma altura."
+        },
+        {
+          "Parametro": "max_asimetria_piernas",
+          "Recomendacion": "Está apoyando más peso en una pierna. Distribuya la carga de forma equilibrada."
+        },
+        {
+          "Parametro": "max_desplazamiento_lateral",
+          "Recomendacion": "Su cuerpo se está yendo de lado durante el esfuerzo. Contraiga el core y evite desplazamientos laterales."
+        },
+        {
+          "Parametro": "simetria_rodillas",
+          "Recomendacion": "Una rodilla colapsa más que la otra (valgo asimétrico). Evite compensaciones y empuje hacia afuera."
+        }
+      ]
+    },
+    {
+      "rep_num": 7,
+      "inicio_seg": 21.8,
+      "fin_seg": 25.33,
+      "calidad": "Incorrecta",
+      "score": 22.2,
+      "recomendaciones": [
+        {
+          "Parametro": "simetria_rodillas",
+          "Recomendacion": "Una rodilla colapsa más que la otra (valgo asimétrico). Evite compensaciones y empuje hacia afuera."
+        },
+        {
+          "Parametro": "max_desplazamiento_lateral",
+          "Recomendacion": "Su cuerpo se está yendo de lado durante el esfuerzo. Contraiga el core y evite desplazamientos laterales."
+        },
+        {
+          "Parametro": "max_asimetria_piernas",
+          "Recomendacion": "Está apoyando más peso en una pierna. Distribuya la carga de forma equilibrada."
+        },
+        {
+          "Parametro": "max_dif_altura_manos",
+          "Recomendacion": "Una mano empuja o tira por encima de la otra. Mantenga ambas a la misma altura."
+        }
+      ]
+    },
+    {
+      "rep_num": 8,
+      "inicio_seg": 25.33,
+      "fin_seg": 29.93,
+      "calidad": "Incorrecta",
+      "score": 25.14,
+      "recomendaciones": [
+        {
+          "Parametro": "max_desplazamiento_lateral",
+          "Recomendacion": "Su cuerpo se está yendo de lado durante el esfuerzo. Contraiga el core y evite desplazamientos laterales."
+        },
+        {
+          "Parametro": "max_asimetria_piernas",
+          "Recomendacion": "Está apoyando más peso en una pierna. Distribuya la carga de forma equilibrada."
+        },
+        {
+          "Parametro": "simetria_rodillas",
+          "Recomendacion": "Una rodilla colapsa más que la otra (valgo asimétrico). Evite compensaciones y empuje hacia afuera."
+        },
+        {
+          "Parametro": "max_dif_altura_manos",
+          "Recomendacion": "Una mano empuja o tira por encima de la otra. Mantenga ambas a la misma altura."
+        }
+      ]
+    },
+    {
+      "rep_num": 9,
+      "inicio_seg": 29.93,
+      "fin_seg": 33.37,
+      "calidad": "Incorrecta",
+      "score": 21.05,
+      "recomendaciones": [
+        {
+          "Parametro": "simetria_rodillas",
+          "Recomendacion": "Una rodilla colapsa más que la otra (valgo asimétrico). Evite compensaciones y empuje hacia afuera."
+        },
+        {
+          "Parametro": "max_desplazamiento_lateral",
+          "Recomendacion": "Su cuerpo se está yendo de lado durante el esfuerzo. Contraiga el core y evite desplazamientos laterales."
+        },
+        {
+          "Parametro": "max_dif_altura_manos",
+          "Recomendacion": "Una mano empuja o tira por encima de la otra. Mantenga ambas a la misma altura."
+        },
+        {
+          "Parametro": "max_asimetria_piernas",
+          "Recomendacion": "Está apoyando más peso en una pierna. Distribuya la carga de forma equilibrada."
+        }
+      ]
+    },
+    {
+      "rep_num": 10,
+      "inicio_seg": 33.37,
+      "fin_seg": 36.77,
+      "calidad": "Incorrecta",
+      "score": 23.37,
+      "recomendaciones": [
+        {
+          "Parametro": "max_inclinacion_barra",
+          "Recomendacion": "Mantenga la barra paralela al suelo."
+        },
+        {
+          "Parametro": "max_dif_altura_manos",
+          "Recomendacion": "Una mano empuja o tira por encima de la otra. Mantenga ambas a la misma altura."
+        },
+        {
+          "Parametro": "max_desplazamiento_lateral",
+          "Recomendacion": "Su cuerpo se está yendo de lado durante el esfuerzo. Contraiga el core y evite desplazamientos laterales."
+        },
+        {
+          "Parametro": "simetria_rodillas",
+          "Recomendacion": "Una rodilla colapsa más que la otra (valgo asimétrico). Evite compensaciones y empuje hacia afuera."
+        }
+      ]
+    }
+  ]
+}

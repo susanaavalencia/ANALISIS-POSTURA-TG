@@ -1,0 +1,142 @@
+{
+  "video_url": "http://100.64.23.48:8000/static/video_in_2132839d_Postura_Overlay.mp4",
+  "video_url_negro": "http://100.64.23.48:8000/None",
+  "repeticiones": [
+    {
+      "rep_num": 1,
+      "inicio_seg": 0.17,
+      "fin_seg": 3.63,
+      "calidad": "Correcta",
+      "score": 83.5,
+      "recomendaciones": [
+        {
+          "Parametro": "simetria_munecas",
+          "Recomendacion": "Procure mantener una alineación más uniforme de las muñecas."
+        },
+        {
+          "Parametro": "simetria_hombros",
+          "Recomendacion": "Se observa una levísima asimetría en los hombros. Intente mantenerlos parejos."
+        }
+      ]
+    },
+    {
+      "rep_num": 2,
+      "inicio_seg": 3.63,
+      "fin_seg": 7.43,
+      "calidad": "Correcta",
+      "score": 78.53,
+      "recomendaciones": [
+        {
+          "Parametro": "simetria_munecas",
+          "Recomendacion": "Procure mantener una alineación más uniforme de las muñecas."
+        },
+        {
+          "Parametro": "simetria_hombros",
+          "Recomendacion": "Se observa una levísima asimetría en los hombros. Intente mantenerlos parejos."
+        }
+      ]
+    },
+    {
+      "rep_num": 3,
+      "inicio_seg": 7.43,
+      "fin_seg": 10.63,
+      "calidad": "Correcta",
+      "score": 83.91,
+      "recomendaciones": [
+        {
+          "Parametro": "simetria_munecas",
+          "Recomendacion": "Procure mantener una alineación más uniforme de las muñecas."
+        },
+        {
+          "Parametro": "simetria_hombros",
+          "Recomendacion": "Se observa una levísima asimetría en los hombros. Intente mantenerlos parejos."
+        }
+      ]
+    },
+    {
+      "rep_num": 4,
+      "inicio_seg": 10.63,
+      "fin_seg": 13.83,
+      "calidad": "Correcta",
+      "score": 76.61,
+      "recomendaciones": [
+        {
+          "Parametro": "simetria_munecas",
+          "Recomendacion": "Procure mantener una alineación más uniforme de las muñecas."
+        },
+        {
+          "Parametro": "simetria_hombros",
+          "Recomendacion": "Se observa una levísima asimetría en los hombros. Intente mantenerlos parejos."
+        }
+      ]
+    },
+    {
+      "rep_num": 5,
+      "inicio_seg": 13.83,
+      "fin_seg": 17.43,
+      "calidad": "Correcta",
+      "score": 78.96,
+      "recomendaciones": [
+        {
+          "Parametro": "simetria_munecas",
+          "Recomendacion": "Procure mantener una alineación más uniforme de las muñecas."
+        },
+        {
+          "Parametro": "simetria_hombros",
+          "Recomendacion": "Se observa una levísima asimetría en los hombros. Intente mantenerlos parejos."
+        }
+      ]
+    },
+    {
+      "rep_num": 6,
+      "inicio_seg": 17.43,
+      "fin_seg": 21.37,
+      "calidad": "Correcta",
+      "score": 81.21,
+      "recomendaciones": [
+        {
+          "Parametro": "simetria_munecas",
+          "Recomendacion": "Procure mantener una alineación más uniforme de las muñecas."
+        },
+        {
+          "Parametro": "simetria_codos",
+          "Recomendacion": "Hubo una pequeña falta de sincronización entre los codos al subir."
+        }
+      ]
+    },
+    {
+      "rep_num": 7,
+      "inicio_seg": 21.37,
+      "fin_seg": 24.27,
+      "calidad": "Correcta",
+      "score": 84.59,
+      "recomendaciones": [
+        {
+          "Parametro": "simetria_munecas",
+          "Recomendacion": "Procure mantener una alineación más uniforme de las muñecas."
+        },
+        {
+          "Parametro": "simetria_hombros",
+          "Recomendacion": "Se observa una levísima asimetría en los hombros. Intente mantenerlos parejos."
+        }
+      ]
+    },
+    {
+      "rep_num": 8,
+      "inicio_seg": 24.27,
+      "fin_seg": 27.73,
+      "calidad": "Correcta",
+      "score": 85.02,
+      "recomendaciones": [
+        {
+          "Parametro": "simetria_munecas",
+          "Recomendacion": "Procure mantener una alineación más uniforme de las muñecas."
+        },
+        {
+          "Parametro": "simetria_hombros",
+          "Recomendacion": "Se observa una levísima asimetría en los hombros. Intente mantenerlos parejos."
+        }
+      ]
+    }
+  ]
+}

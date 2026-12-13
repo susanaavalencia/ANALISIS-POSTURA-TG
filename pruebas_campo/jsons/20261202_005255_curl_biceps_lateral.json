@@ -1,0 +1,105 @@
+{
+  "video_url": "http://100.64.23.48:8000/static/video_in_2277030b_Postura_Overlay.mp4",
+  "video_url_negro": "http://100.64.23.48:8000/None",
+  "repeticiones": [
+    {
+      "rep_num": 1,
+      "inicio_seg": 0.47,
+      "fin_seg": 4.47,
+      "calidad": "Correcta",
+      "score": 94.44,
+      "recomendaciones": [
+        {
+          "Parametro": "distancia_media_codo_hombro",
+          "Recomendacion": "Los codos rozan el torso. Si siente incomodidad, ábralos unos grados."
+        }
+      ]
+    },
+    {
+      "rep_num": 2,
+      "inicio_seg": 4.47,
+      "fin_seg": 8.37,
+      "calidad": "Correcta",
+      "score": 95.98,
+      "recomendaciones": [
+        {
+          "Parametro": "Sin observaciones",
+          "Recomendacion": "Todos los indicadores biomecánicos se encuentran dentro de los rangos de referencia."
+        }
+      ]
+    },
+    {
+      "rep_num": 3,
+      "inicio_seg": 8.37,
+      "fin_seg": 13.13,
+      "calidad": "Correcta",
+      "score": 93.93,
+      "recomendaciones": [
+        {
+          "Parametro": "Sin observaciones",
+          "Recomendacion": "Todos los indicadores biomecánicos se encuentran dentro de los rangos de referencia."
+        }
+      ]
+    },
+    {
+      "rep_num": 4,
+      "inicio_seg": 19.83,
+      "fin_seg": 24.63,
+      "calidad": "Correcta",
+      "score": 93.68,
+      "recomendaciones": [
+        {
+          "Parametro": "Sin observaciones",
+          "Recomendacion": "Todos los indicadores biomecánicos se encuentran dentro de los rangos de referencia."
+        }
+      ]
+    },
+    {
+      "rep_num": 5,
+      "inicio_seg": 24.63,
+      "fin_seg": 28.4,
+      "calidad": "Correcta",
+      "score": 95.21,
+      "recomendaciones": [
+        {
+          "Parametro": "Sin observaciones",
+          "Recomendacion": "Todos los indicadores biomecánicos se encuentran dentro de los rangos de referencia."
+        }
+      ]
+    },
+    {
+      "rep_num": 6,
+      "inicio_seg": 30.03,
+      "fin_seg": 33.6,
+      "calidad": "Correcta",
+      "score": 87.93,
+      "recomendaciones": [
+        {
+          "Parametro": "velocidad_media_codo",
+          "Recomendacion": "El ritmo fue un poco acelerado. Priorice sentir el músculo durante la bajada (fase excéntrica)."
+        },
+        {
+          "Parametro": "distancia_media_codo_cadera",
+          "Recomendacion": "El movimiento está bien, mantenga esa firmeza."
+        }
+      ]
+    },
+    {
+      "rep_num": 7,
+      "inicio_seg": 34.5,
+      "fin_seg": 39.2,
+      "calidad": "Incorrecta",
+      "score": 39.26,
+      "recomendaciones": [
+        {
+          "Parametro": "rom_codo",
+          "Recomendacion": "Está hiperextendiendo el codo al final del movimiento. Mantenga una micro-flexión articular por seguridad."
+        },
+        {
+          "Parametro": "velocidad_media_codo",
+          "Recomendacion": "El movimiento es demasiado rápido por inercia. Realice el movimiento de forma más controlada (sobre todo al bajar)."
+        }
+      ]
+    }
+  ]
+}

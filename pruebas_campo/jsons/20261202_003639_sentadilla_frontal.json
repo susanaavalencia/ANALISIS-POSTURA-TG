@@ -1,0 +1,142 @@
+{
+  "video_url": "http://100.64.23.48:8000/static/video_in_5cf5a773_Postura_Overlay.mp4",
+  "video_url_negro": "http://100.64.23.48:8000/None",
+  "repeticiones": [
+    {
+      "rep_num": 1,
+      "inicio_seg": 0.87,
+      "fin_seg": 3.17,
+      "calidad": "Correcta",
+      "score": 95.07,
+      "recomendaciones": [
+        {
+          "Parametro": "max_inclinacion_hombros",
+          "Recomendacion": "Torso estable."
+        }
+      ]
+    },
+    {
+      "rep_num": 2,
+      "inicio_seg": 3.17,
+      "fin_seg": 6.17,
+      "calidad": "Correcta",
+      "score": 93.51,
+      "recomendaciones": [
+        {
+          "Parametro": "max_dif_altura_rodillas",
+          "Recomendacion": "Buena estabilidad de rodillas."
+        },
+        {
+          "Parametro": "max_dif_altura_caderas",
+          "Recomendacion": "Puede reducir ligeramente una pequeña inclinación lateral de la pelvis."
+        }
+      ]
+    },
+    {
+      "rep_num": 3,
+      "inicio_seg": 6.17,
+      "fin_seg": 8.63,
+      "calidad": "Correcta",
+      "score": 91.01,
+      "recomendaciones": [
+        {
+          "Parametro": "max_inclinacion_caderas",
+          "Recomendacion": "Rotación pélvica controlada."
+        },
+        {
+          "Parametro": "simetria_rodillas",
+          "Recomendacion": "Una rodilla rotó imperceptiblemente. Mantenga la tensión en ambas por igual."
+        }
+      ]
+    },
+    {
+      "rep_num": 4,
+      "inicio_seg": 8.63,
+      "fin_seg": 11.97,
+      "calidad": "Correcta",
+      "score": 89.38,
+      "recomendaciones": [
+        {
+          "Parametro": "simetria_rodillas",
+          "Recomendacion": "Una rodilla rotó imperceptiblemente. Mantenga la tensión en ambas por igual."
+        },
+        {
+          "Parametro": "max_dif_altura_hombros",
+          "Recomendacion": "Se observa una leve diferencia de altura entre hombros."
+        }
+      ]
+    },
+    {
+      "rep_num": 5,
+      "inicio_seg": 11.97,
+      "fin_seg": 14.83,
+      "calidad": "Correcta",
+      "score": 89.01,
+      "recomendaciones": [
+        {
+          "Parametro": "max_inclinacion_caderas",
+          "Recomendacion": "Rotación pélvica controlada."
+        },
+        {
+          "Parametro": "simetria_rodillas",
+          "Recomendacion": "Una rodilla rotó imperceptiblemente. Mantenga la tensión en ambas por igual."
+        }
+      ]
+    },
+    {
+      "rep_num": 6,
+      "inicio_seg": 14.83,
+      "fin_seg": 18.33,
+      "calidad": "Correcta",
+      "score": 94.03,
+      "recomendaciones": [
+        {
+          "Parametro": "max_inclinacion_caderas",
+          "Recomendacion": "Rotación pélvica controlada."
+        },
+        {
+          "Parametro": "simetria_rodillas",
+          "Recomendacion": "Una rodilla rotó imperceptiblemente. Mantenga la tensión en ambas por igual."
+        }
+      ]
+    },
+    {
+      "rep_num": 7,
+      "inicio_seg": 18.33,
+      "fin_seg": 21.1,
+      "calidad": "Correcta",
+      "score": 87.98,
+      "recomendaciones": [
+        {
+          "Parametro": "max_inclinacion_caderas",
+          "Recomendacion": "Rotación pélvica controlada."
+        },
+        {
+          "Parametro": "simetria_rodillas",
+          "Recomendacion": "Una rodilla rotó imperceptiblemente. Mantenga la tensión en ambas por igual."
+        }
+      ]
+    },
+    {
+      "rep_num": 8,
+      "inicio_seg": 21.1,
+      "fin_seg": 24.1,
+      "calidad": "Incorrecta",
+      "score": 38.23,
+      "recomendaciones": [
+        {
+          "Parametro": "max_inclinacion_caderas",
+          "Recomendacion": "Procure mantener la pelvis nivelada."
+        },
+        {
+          "Parametro": "simetria_rodillas",
+          "Recomendacion": "Una rodilla colapsa más que la otra (valgo asimétrico). Evite compensaciones y empuje hacia afuera."
+        },
+        {
+          "Parametro": "max_dif_altura_hombros",
+          "Recomendacion": "Un hombro está más alto que el otro (encogimiento). Baje los hombros y estabilice."
+        }
+      ]
+    }
+  ]
+}

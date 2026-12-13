@@ -1,0 +1,110 @@
+{
+  "video_url": "http://100.64.23.48:8000/static/video_in_5c8b6efb_Postura_Overlay.mp4",
+  "video_url_negro": "http://100.64.23.48:8000/None",
+  "repeticiones": [
+    {
+      "rep_num": 1,
+      "inicio_seg": 0.0,
+      "fin_seg": 4.07,
+      "calidad": "Incorrecta",
+      "score": 31.85,
+      "recomendaciones": [
+        {
+          "Parametro": "distancia_mano_rodilla",
+          "Recomendacion": "La barra está muy alejada de las piernas (alto riesgo lumbar). Manténgala raspando o muy pegada al cuerpo."
+        }
+      ]
+    },
+    {
+      "rep_num": 2,
+      "inicio_seg": 4.07,
+      "fin_seg": 7.23,
+      "calidad": "Incorrecta",
+      "score": 31.29,
+      "recomendaciones": [
+        {
+          "Parametro": "distancia_mano_rodilla",
+          "Recomendacion": "La barra está muy alejada de las piernas (alto riesgo lumbar). Manténgala raspando o muy pegada al cuerpo."
+        }
+      ]
+    },
+    {
+      "rep_num": 3,
+      "inicio_seg": 7.23,
+      "fin_seg": 10.77,
+      "calidad": "Correcta",
+      "score": 89.81,
+      "recomendaciones": [
+        {
+          "Parametro": "distancia_mano_rodilla",
+          "Recomendacion": "La barra se separó ligeramente de sus muslos/espinillas. Manténgala rozando el cuerpo."
+        }
+      ]
+    },
+    {
+      "rep_num": 4,
+      "inicio_seg": 10.77,
+      "fin_seg": 13.9,
+      "calidad": "Correcta",
+      "score": 89.26,
+      "recomendaciones": [
+        {
+          "Parametro": "distancia_mano_rodilla",
+          "Recomendacion": "La barra se separó ligeramente de sus muslos/espinillas. Manténgala rozando el cuerpo."
+        }
+      ]
+    },
+    {
+      "rep_num": 5,
+      "inicio_seg": 13.9,
+      "fin_seg": 17.5,
+      "calidad": "Incorrecta",
+      "score": 32.73,
+      "recomendaciones": [
+        {
+          "Parametro": "distancia_mano_rodilla",
+          "Recomendacion": "La barra está muy alejada de las piernas (alto riesgo lumbar). Manténgala raspando o muy pegada al cuerpo."
+        }
+      ]
+    },
+    {
+      "rep_num": 6,
+      "inicio_seg": 17.5,
+      "fin_seg": 20.67,
+      "calidad": "Incorrecta",
+      "score": 37.63,
+      "recomendaciones": [
+        {
+          "Parametro": "distancia_mano_rodilla",
+          "Recomendacion": "La barra está muy alejada de las piernas (alto riesgo lumbar). Manténgala raspando o muy pegada al cuerpo."
+        }
+      ]
+    },
+    {
+      "rep_num": 7,
+      "inicio_seg": 20.67,
+      "fin_seg": 24.03,
+      "calidad": "Correcta",
+      "score": 86.38,
+      "recomendaciones": [
+        {
+          "Parametro": "distancia_mano_rodilla",
+          "Recomendacion": "La barra se separó ligeramente de sus muslos/espinillas. Manténgala rozando el cuerpo."
+        }
+      ]
+    },
+    {
+      "rep_num": 8,
+      "inicio_seg": 24.03,
+      "fin_seg": 27.13,
+      "calidad": "Correcta",
+      "score": 91.91,
+      "recomendaciones": [
+        {
+          "Parametro": "distancia_mano_rodilla",
+          "Recomendacion": "La barra se separó ligeramente de sus muslos/espinillas. Manténgala rozando el cuerpo."
+        }
+      ]
+    }
+  ]
+}

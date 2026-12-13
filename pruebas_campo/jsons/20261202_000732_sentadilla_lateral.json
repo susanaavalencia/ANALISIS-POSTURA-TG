@@ -1,0 +1,142 @@
+{
+  "video_url": "http://100.64.23.48:8000/static/video_in_182ac5d6_Postura_Overlay.mp4",
+  "video_url_negro": "http://100.64.23.48:8000/None",
+  "repeticiones": [
+    {
+      "rep_num": 1,
+      "inicio_seg": 1.07,
+      "fin_seg": 4.63,
+      "calidad": "Correcta",
+      "score": 87.25,
+      "recomendaciones": [
+        {
+          "Parametro": "angulo_min_rodilla",
+          "Recomendacion": "La ejecución es adecuada, pero podría limitar ligeramente la profundidad final para no forzar la articulación."
+        },
+        {
+          "Parametro": "angulo_min_cadera",
+          "Recomendacion": "La técnica es correcta, aunque bajar un poco más la cadera podría optimizar la activación muscular."
+        }
+      ]
+    },
+    {
+      "rep_num": 2,
+      "inicio_seg": 4.63,
+      "fin_seg": 7.4,
+      "calidad": "Correcta",
+      "score": 77.32,
+      "recomendaciones": [
+        {
+          "Parametro": "angulo_min_rodilla",
+          "Recomendacion": "La ejecución es adecuada, pero podría limitar ligeramente la profundidad final para no forzar la articulación."
+        },
+        {
+          "Parametro": "angulo_min_cadera",
+          "Recomendacion": "La técnica es correcta, aunque bajar un poco más la cadera podría optimizar la activación muscular."
+        }
+      ]
+    },
+    {
+      "rep_num": 3,
+      "inicio_seg": 7.4,
+      "fin_seg": 10.63,
+      "calidad": "Correcta",
+      "score": 89.07,
+      "recomendaciones": [
+        {
+          "Parametro": "angulo_min_rodilla",
+          "Recomendacion": "La ejecución es adecuada, pero podría limitar ligeramente la profundidad final para no forzar la articulación."
+        },
+        {
+          "Parametro": "longitud_torso",
+          "Recomendacion": "Se nota una pequeñísima extensión lumbar. Mantenga el core un poco más apretado."
+        }
+      ]
+    },
+    {
+      "rep_num": 4,
+      "inicio_seg": 10.63,
+      "fin_seg": 13.73,
+      "calidad": "Correcta",
+      "score": 82.3,
+      "recomendaciones": [
+        {
+          "Parametro": "angulo_min_rodilla",
+          "Recomendacion": "La ejecución es adecuada, pero podría limitar ligeramente la profundidad final para no forzar la articulación."
+        },
+        {
+          "Parametro": "angulo_min_cadera",
+          "Recomendacion": "La técnica es correcta, aunque bajar un poco más la cadera podría optimizar la activación muscular."
+        }
+      ]
+    },
+    {
+      "rep_num": 5,
+      "inicio_seg": 13.73,
+      "fin_seg": 16.6,
+      "calidad": "Correcta",
+      "score": 82.31,
+      "recomendaciones": [
+        {
+          "Parametro": "angulo_min_rodilla",
+          "Recomendacion": "La ejecución es adecuada, pero podría limitar ligeramente la profundidad final para no forzar la articulación."
+        },
+        {
+          "Parametro": "angulo_min_cadera",
+          "Recomendacion": "La técnica es correcta, aunque bajar un poco más la cadera podría optimizar la activación muscular."
+        }
+      ]
+    },
+    {
+      "rep_num": 6,
+      "inicio_seg": 16.6,
+      "fin_seg": 20.2,
+      "calidad": "Correcta",
+      "score": 87.93,
+      "recomendaciones": [
+        {
+          "Parametro": "angulo_min_rodilla",
+          "Recomendacion": "La ejecución es adecuada, pero podría limitar ligeramente la profundidad final para no forzar la articulación."
+        },
+        {
+          "Parametro": "longitud_torso",
+          "Recomendacion": "Se nota una pequeñísima extensión lumbar. Mantenga el core un poco más apretado."
+        }
+      ]
+    },
+    {
+      "rep_num": 7,
+      "inicio_seg": 20.2,
+      "fin_seg": 23.43,
+      "calidad": "Correcta",
+      "score": 87.68,
+      "recomendaciones": [
+        {
+          "Parametro": "angulo_min_rodilla",
+          "Recomendacion": "La ejecución es adecuada, pero podría limitar ligeramente la profundidad final para no forzar la articulación."
+        },
+        {
+          "Parametro": "longitud_torso",
+          "Recomendacion": "Se nota una pequeñísima extensión lumbar. Mantenga el core un poco más apretado."
+        }
+      ]
+    },
+    {
+      "rep_num": 8,
+      "inicio_seg": 23.43,
+      "fin_seg": 26.57,
+      "calidad": "Correcta",
+      "score": 83.75,
+      "recomendaciones": [
+        {
+          "Parametro": "angulo_min_rodilla",
+          "Recomendacion": "La ejecución es adecuada, pero podría limitar ligeramente la profundidad final para no forzar la articulación."
+        },
+        {
+          "Parametro": "angulo_min_cadera",
+          "Recomendacion": "La técnica es correcta, aunque bajar un poco más la cadera podría optimizar la activación muscular."
+        }
+      ]
+    }
+  ]
+}

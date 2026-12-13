@@ -1,0 +1,145 @@
+{
+  "video_url": "http://100.64.23.48:8000/static/video_in_e767c4cd_Postura_Overlay.mp4",
+  "video_url_negro": "http://100.64.23.48:8000/None",
+  "repeticiones": [
+    {
+      "rep_num": 1,
+      "inicio_seg": 0.1,
+      "fin_seg": 3.67,
+      "calidad": "Incorrecta",
+      "score": 33.56,
+      "recomendaciones": [
+        {
+          "Parametro": "rom_codo",
+          "Recomendacion": "El rango de movimiento es muy corto (media repetición). Estire y contraiga el brazo completamente."
+        },
+        {
+          "Parametro": "velocidad_media_codo",
+          "Recomendacion": "El movimiento es excesivamente lento (posible fatiga o peso excesivo). Mantenga un ritmo fluido."
+        },
+        {
+          "Parametro": "distancia_media_codo_cadera",
+          "Recomendacion": "El brazo está demasiado tenso contra el cuerpo. Permita un movimiento natural del bíceps."
+        }
+      ]
+    },
+    {
+      "rep_num": 2,
+      "inicio_seg": 3.67,
+      "fin_seg": 7.17,
+      "calidad": "Correcta",
+      "score": 84.44,
+      "recomendaciones": [
+        {
+          "Parametro": "rom_codo",
+          "Recomendacion": "Podría aumentar ligeramente el rango de movimiento del codo para una contracción completa."
+        },
+        {
+          "Parametro": "velocidad_media_codo",
+          "Recomendacion": "El ritmo fue un poco pausado. Si le cuesta mucho, considere bajar ligeramente el peso."
+        }
+      ]
+    },
+    {
+      "rep_num": 3,
+      "inicio_seg": 7.17,
+      "fin_seg": 10.8,
+      "calidad": "Correcta",
+      "score": 85.14,
+      "recomendaciones": [
+        {
+          "Parametro": "rom_codo",
+          "Recomendacion": "Podría aumentar ligeramente el rango de movimiento del codo para una contracción completa."
+        },
+        {
+          "Parametro": "distancia_media_codo_cadera",
+          "Recomendacion": "El movimiento está bien, mantenga esa firmeza."
+        }
+      ]
+    },
+    {
+      "rep_num": 4,
+      "inicio_seg": 10.8,
+      "fin_seg": 14.67,
+      "calidad": "Correcta",
+      "score": 91.17,
+      "recomendaciones": []
+    },
+    {
+      "rep_num": 5,
+      "inicio_seg": 14.67,
+      "fin_seg": 18.2,
+      "calidad": "Incorrecta",
+      "score": 33.83,
+      "recomendaciones": [
+        {
+          "Parametro": "rom_codo",
+          "Recomendacion": "El rango de movimiento es muy corto (media repetición). Estire y contraiga el brazo completamente."
+        },
+        {
+          "Parametro": "velocidad_media_codo",
+          "Recomendacion": "El movimiento es excesivamente lento (posible fatiga o peso excesivo). Mantenga un ritmo fluido."
+        },
+        {
+          "Parametro": "distancia_media_codo_cadera",
+          "Recomendacion": "El brazo está demasiado tenso contra el cuerpo. Permita un movimiento natural del bíceps."
+        }
+      ]
+    },
+    {
+      "rep_num": 6,
+      "inicio_seg": 19.17,
+      "fin_seg": 22.9,
+      "calidad": "Incorrecta",
+      "score": 30.0,
+      "recomendaciones": [
+        {
+          "Parametro": "rom_codo",
+          "Recomendacion": "El rango de movimiento es muy corto (media repetición). Estire y contraiga el brazo completamente."
+        },
+        {
+          "Parametro": "distancia_media_codo_cadera",
+          "Recomendacion": "El brazo está demasiado tenso contra el cuerpo. Permita un movimiento natural del bíceps."
+        }
+      ]
+    },
+    {
+      "rep_num": 7,
+      "inicio_seg": 25.7,
+      "fin_seg": 28.57,
+      "calidad": "Incorrecta",
+      "score": 31.68,
+      "recomendaciones": [
+        {
+          "Parametro": "distancia_media_codo_cadera",
+          "Recomendacion": "El brazo está demasiado tenso contra el cuerpo. Permita un movimiento natural del bíceps."
+        },
+        {
+          "Parametro": "distancia_media_codo_hombro",
+          "Recomendacion": "Los codos están muy separados del torso ('flare'). Acérquelos al cuerpo para proteger los hombros."
+        }
+      ]
+    },
+    {
+      "rep_num": 8,
+      "inicio_seg": 29.9,
+      "fin_seg": 33.4,
+      "calidad": "Incorrecta",
+      "score": 32.21,
+      "recomendaciones": [
+        {
+          "Parametro": "velocidad_media_codo",
+          "Recomendacion": "El movimiento es excesivamente lento (posible fatiga o peso excesivo). Mantenga un ritmo fluido."
+        },
+        {
+          "Parametro": "distancia_media_codo_cadera",
+          "Recomendacion": "El brazo está demasiado tenso contra el cuerpo. Permita un movimiento natural del bíceps."
+        },
+        {
+          "Parametro": "distancia_media_codo_hombro",
+          "Recomendacion": "Los codos están muy separados del torso ('flare'). Acérquelos al cuerpo para proteger los hombros."
+        }
+      ]
+    }
+  ]
+}

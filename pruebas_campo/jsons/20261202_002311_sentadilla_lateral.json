@@ -1,0 +1,131 @@
+{
+  "video_url": "http://100.64.23.48:8000/static/video_in_94de8853_Postura_Overlay.mp4",
+  "video_url_negro": "http://100.64.23.48:8000/None",
+  "repeticiones": [
+    {
+      "rep_num": 1,
+      "inicio_seg": 0.37,
+      "fin_seg": 2.93,
+      "calidad": "Correcta",
+      "score": 93.98,
+      "recomendaciones": [
+        {
+          "Parametro": "angulo_min_cadera",
+          "Recomendacion": "La técnica es correcta, aunque bajar un poco más la cadera podría optimizar la activación muscular."
+        }
+      ]
+    },
+    {
+      "rep_num": 2,
+      "inicio_seg": 2.93,
+      "fin_seg": 6.37,
+      "calidad": "Correcta",
+      "score": 89.98,
+      "recomendaciones": [
+        {
+          "Parametro": "angulo_min_cadera",
+          "Recomendacion": "La técnica es correcta, aunque bajar un poco más la cadera podría optimizar la activación muscular."
+        },
+        {
+          "Parametro": "longitud_torso",
+          "Recomendacion": "Intente sacar un poco más el pecho para evitar que la espalda empiece a encorvarse."
+        }
+      ]
+    },
+    {
+      "rep_num": 3,
+      "inicio_seg": 6.37,
+      "fin_seg": 9.67,
+      "calidad": "Correcta",
+      "score": 94.16,
+      "recomendaciones": [
+        {
+          "Parametro": "Sin observaciones",
+          "Recomendacion": "Todos los indicadores biomecánicos se encuentran dentro de los rangos de referencia."
+        }
+      ]
+    },
+    {
+      "rep_num": 4,
+      "inicio_seg": 9.67,
+      "fin_seg": 12.67,
+      "calidad": "Correcta",
+      "score": 95.74,
+      "recomendaciones": [
+        {
+          "Parametro": "Sin observaciones",
+          "Recomendacion": "Todos los indicadores biomecánicos se encuentran dentro de los rangos de referencia."
+        }
+      ]
+    },
+    {
+      "rep_num": 5,
+      "inicio_seg": 12.67,
+      "fin_seg": 16.13,
+      "calidad": "Correcta",
+      "score": 94.28,
+      "recomendaciones": [
+        {
+          "Parametro": "Sin observaciones",
+          "Recomendacion": "Todos los indicadores biomecánicos se encuentran dentro de los rangos de referencia."
+        }
+      ]
+    },
+    {
+      "rep_num": 6,
+      "inicio_seg": 16.13,
+      "fin_seg": 19.4,
+      "calidad": "Correcta",
+      "score": 95.82,
+      "recomendaciones": [
+        {
+          "Parametro": "Sin observaciones",
+          "Recomendacion": "Todos los indicadores biomecánicos se encuentran dentro de los rangos de referencia."
+        }
+      ]
+    },
+    {
+      "rep_num": 7,
+      "inicio_seg": 19.4,
+      "fin_seg": 22.7,
+      "calidad": "Correcta",
+      "score": 95.4,
+      "recomendaciones": [
+        {
+          "Parametro": "Sin observaciones",
+          "Recomendacion": "Todos los indicadores biomecánicos se encuentran dentro de los rangos de referencia."
+        }
+      ]
+    },
+    {
+      "rep_num": 8,
+      "inicio_seg": 22.7,
+      "fin_seg": 26.57,
+      "calidad": "Correcta",
+      "score": 93.1,
+      "recomendaciones": [
+        {
+          "Parametro": "Sin observaciones",
+          "Recomendacion": "Todos los indicadores biomecánicos se encuentran dentro de los rangos de referencia."
+        }
+      ]
+    },
+    {
+      "rep_num": 9,
+      "inicio_seg": 26.57,
+      "fin_seg": 29.53,
+      "calidad": "Correcta",
+      "score": 84.16,
+      "recomendaciones": [
+        {
+          "Parametro": "angulo_min_cadera",
+          "Recomendacion": "Tenga cuidado con no relajar la cadera en el punto más bajo del movimiento."
+        },
+        {
+          "Parametro": "longitud_torso",
+          "Recomendacion": "Se nota una pequeñísima extensión lumbar. Mantenga el core un poco más apretado."
+        }
+      ]
+    }
+  ]
+}

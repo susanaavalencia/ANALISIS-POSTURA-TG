@@ -1,0 +1,105 @@
+{
+  "video_url": "http://100.64.23.48:8000/static/video_in_ee51af84_Postura_Overlay.mp4",
+  "video_url_negro": "http://100.64.23.48:8000/None",
+  "repeticiones": [
+    {
+      "rep_num": 1,
+      "inicio_seg": 0.0,
+      "fin_seg": 3.3,
+      "calidad": "Correcta",
+      "score": 96.41,
+      "recomendaciones": [
+        {
+          "Parametro": "Sin observaciones",
+          "Recomendacion": "Todos los indicadores biomecánicos se encuentran dentro de los rangos de referencia."
+        }
+      ]
+    },
+    {
+      "rep_num": 2,
+      "inicio_seg": 3.3,
+      "fin_seg": 7.63,
+      "calidad": "Correcta",
+      "score": 95.42,
+      "recomendaciones": [
+        {
+          "Parametro": "Sin observaciones",
+          "Recomendacion": "Todos los indicadores biomecánicos se encuentran dentro de los rangos de referencia."
+        }
+      ]
+    },
+    {
+      "rep_num": 3,
+      "inicio_seg": 7.63,
+      "fin_seg": 11.43,
+      "calidad": "Correcta",
+      "score": 95.35,
+      "recomendaciones": [
+        {
+          "Parametro": "Sin observaciones",
+          "Recomendacion": "Todos los indicadores biomecánicos se encuentran dentro de los rangos de referencia."
+        }
+      ]
+    },
+    {
+      "rep_num": 4,
+      "inicio_seg": 11.43,
+      "fin_seg": 14.23,
+      "calidad": "Correcta",
+      "score": 89.22,
+      "recomendaciones": [
+        {
+          "Parametro": "simetria_hombros",
+          "Recomendacion": "La ejecución es adecuada; procure alinear un poco mejor los hombros."
+        }
+      ]
+    },
+    {
+      "rep_num": 5,
+      "inicio_seg": 15.03,
+      "fin_seg": 18.8,
+      "calidad": "Correcta",
+      "score": 92.04,
+      "recomendaciones": [
+        {
+          "Parametro": "simetria_hombros",
+          "Recomendacion": "La ejecución es adecuada; procure alinear un poco mejor los hombros."
+        }
+      ]
+    },
+    {
+      "rep_num": 6,
+      "inicio_seg": 19.6,
+      "fin_seg": 23.97,
+      "calidad": "Correcta",
+      "score": 90.03,
+      "recomendaciones": [
+        {
+          "Parametro": "simetria_hombros",
+          "Recomendacion": "La ejecución es adecuada; procure alinear un poco mejor los hombros."
+        }
+      ]
+    },
+    {
+      "rep_num": 7,
+      "inicio_seg": 23.97,
+      "fin_seg": 28.5,
+      "calidad": "Correcta",
+      "score": 91.38,
+      "recomendaciones": []
+    },
+    {
+      "rep_num": 8,
+      "inicio_seg": 28.57,
+      "fin_seg": 33.33,
+      "calidad": "Correcta",
+      "score": 79.85,
+      "recomendaciones": [
+        {
+          "Parametro": "max_dif_altura_munecas",
+          "Recomendacion": "Puede mejorar la alineación vertical milimétrica de las muñecas."
+        }
+      ]
+    }
+  ]
+}

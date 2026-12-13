@@ -1,0 +1,122 @@
+{
+  "video_url": "http://100.64.23.48:8000/static/video_in_b7dbdd61_Postura_Overlay.mp4",
+  "video_url_negro": "http://100.64.23.48:8000/None",
+  "repeticiones": [
+    {
+      "rep_num": 1,
+      "inicio_seg": 0.3,
+      "fin_seg": 1.5,
+      "calidad": "Correcta",
+      "score": 89.49,
+      "recomendaciones": [
+        {
+          "Parametro": "velocidad_media_codo",
+          "Recomendacion": "El ritmo fue un poco acelerado. Priorice sentir el músculo durante la bajada (fase excéntrica)."
+        }
+      ]
+    },
+    {
+      "rep_num": 2,
+      "inicio_seg": 1.5,
+      "fin_seg": 3.83,
+      "calidad": "Correcta",
+      "score": 94.81,
+      "recomendaciones": [
+        {
+          "Parametro": "trayectoria_horizontal_barra",
+          "Recomendacion": "Reduzca pequeños desplazamientos laterales o frontales de la barra."
+        }
+      ]
+    },
+    {
+      "rep_num": 3,
+      "inicio_seg": 3.83,
+      "fin_seg": 6.3,
+      "calidad": "Correcta",
+      "score": 89.7,
+      "recomendaciones": [
+        {
+          "Parametro": "rom_codo",
+          "Recomendacion": "Podría aumentar ligeramente el rango de movimiento del codo para una contracción completa."
+        },
+        {
+          "Parametro": "desplazamiento_horizontal_barra",
+          "Recomendacion": "Buena línea de empuje."
+        }
+      ]
+    },
+    {
+      "rep_num": 4,
+      "inicio_seg": 6.3,
+      "fin_seg": 8.6,
+      "calidad": "Correcta",
+      "score": 92.04,
+      "recomendaciones": [
+        {
+          "Parametro": "rom_codo",
+          "Recomendacion": "Podría aumentar ligeramente el rango de movimiento del codo para una contracción completa."
+        },
+        {
+          "Parametro": "desplazamiento_horizontal_barra",
+          "Recomendacion": "Buena línea de empuje."
+        }
+      ]
+    },
+    {
+      "rep_num": 5,
+      "inicio_seg": 8.6,
+      "fin_seg": 10.87,
+      "calidad": "Correcta",
+      "score": 91.42,
+      "recomendaciones": [
+        {
+          "Parametro": "rom_codo",
+          "Recomendacion": "Podría aumentar ligeramente el rango de movimiento del codo para una contracción completa."
+        }
+      ]
+    },
+    {
+      "rep_num": 6,
+      "inicio_seg": 10.87,
+      "fin_seg": 13.33,
+      "calidad": "Correcta",
+      "score": 91.28,
+      "recomendaciones": [
+        {
+          "Parametro": "rom_codo",
+          "Recomendacion": "Podría aumentar ligeramente el rango de movimiento del codo para una contracción completa."
+        },
+        {
+          "Parametro": "profundidad_descenso",
+          "Recomendacion": "Podría ganar un poco más de rango descendiendo un par de centímetros más."
+        }
+      ]
+    },
+    {
+      "rep_num": 7,
+      "inicio_seg": 13.33,
+      "fin_seg": 15.53,
+      "calidad": "Incorrecta",
+      "score": 41.34,
+      "recomendaciones": [
+        {
+          "Parametro": "profundidad_descenso",
+          "Recomendacion": "El recorrido es incompleto. Controle la profundidad bajando un poco más."
+        }
+      ]
+    },
+    {
+      "rep_num": 8,
+      "inicio_seg": 15.53,
+      "fin_seg": 17.83,
+      "calidad": "Correcta",
+      "score": 93.21,
+      "recomendaciones": [
+        {
+          "Parametro": "desplazamiento_horizontal_barra",
+          "Recomendacion": "Buena línea de empuje."
+        }
+      ]
+    }
+  ]
+}

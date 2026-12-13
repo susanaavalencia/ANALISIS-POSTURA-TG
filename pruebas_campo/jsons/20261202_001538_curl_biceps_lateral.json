@@ -1,0 +1,142 @@
+{
+  "video_url": "http://100.64.23.48:8000/static/video_in_3f04c28f_Postura_Overlay.mp4",
+  "video_url_negro": "http://100.64.23.48:8000/None",
+  "repeticiones": [
+    {
+      "rep_num": 1,
+      "inicio_seg": 1.17,
+      "fin_seg": 5.53,
+      "calidad": "Correcta",
+      "score": 74.3,
+      "recomendaciones": [
+        {
+          "Parametro": "rom_codo",
+          "Recomendacion": "Podría aumentar ligeramente el rango de movimiento del codo para una contracción completa."
+        },
+        {
+          "Parametro": "velocidad_media_codo",
+          "Recomendacion": "El ritmo fue un poco pausado. Si le cuesta mucho, considere bajar ligeramente el peso."
+        }
+      ]
+    },
+    {
+      "rep_num": 2,
+      "inicio_seg": 5.53,
+      "fin_seg": 8.83,
+      "calidad": "Correcta",
+      "score": 76.18,
+      "recomendaciones": [
+        {
+          "Parametro": "rom_codo",
+          "Recomendacion": "Podría aumentar ligeramente el rango de movimiento del codo para una contracción completa."
+        },
+        {
+          "Parametro": "velocidad_media_codo",
+          "Recomendacion": "El ritmo fue un poco pausado. Si le cuesta mucho, considere bajar ligeramente el peso."
+        }
+      ]
+    },
+    {
+      "rep_num": 3,
+      "inicio_seg": 8.83,
+      "fin_seg": 12.17,
+      "calidad": "Correcta",
+      "score": 77.36,
+      "recomendaciones": [
+        {
+          "Parametro": "rom_codo",
+          "Recomendacion": "Podría aumentar ligeramente el rango de movimiento del codo para una contracción completa."
+        },
+        {
+          "Parametro": "velocidad_media_codo",
+          "Recomendacion": "El ritmo fue un poco pausado. Si le cuesta mucho, considere bajar ligeramente el peso."
+        }
+      ]
+    },
+    {
+      "rep_num": 4,
+      "inicio_seg": 12.17,
+      "fin_seg": 15.47,
+      "calidad": "Correcta",
+      "score": 75.53,
+      "recomendaciones": [
+        {
+          "Parametro": "rom_codo",
+          "Recomendacion": "Podría aumentar ligeramente el rango de movimiento del codo para una contracción completa."
+        },
+        {
+          "Parametro": "velocidad_media_codo",
+          "Recomendacion": "El ritmo fue un poco pausado. Si le cuesta mucho, considere bajar ligeramente el peso."
+        }
+      ]
+    },
+    {
+      "rep_num": 5,
+      "inicio_seg": 15.47,
+      "fin_seg": 19.1,
+      "calidad": "Correcta",
+      "score": 75.94,
+      "recomendaciones": [
+        {
+          "Parametro": "rom_codo",
+          "Recomendacion": "Podría aumentar ligeramente el rango de movimiento del codo para una contracción completa."
+        },
+        {
+          "Parametro": "velocidad_media_codo",
+          "Recomendacion": "El ritmo fue un poco pausado. Si le cuesta mucho, considere bajar ligeramente el peso."
+        }
+      ]
+    },
+    {
+      "rep_num": 6,
+      "inicio_seg": 19.1,
+      "fin_seg": 22.63,
+      "calidad": "Correcta",
+      "score": 76.87,
+      "recomendaciones": [
+        {
+          "Parametro": "rom_codo",
+          "Recomendacion": "Podría aumentar ligeramente el rango de movimiento del codo para una contracción completa."
+        },
+        {
+          "Parametro": "velocidad_media_codo",
+          "Recomendacion": "El ritmo fue un poco pausado. Si le cuesta mucho, considere bajar ligeramente el peso."
+        }
+      ]
+    },
+    {
+      "rep_num": 7,
+      "inicio_seg": 22.63,
+      "fin_seg": 26.33,
+      "calidad": "Correcta",
+      "score": 76.45,
+      "recomendaciones": [
+        {
+          "Parametro": "rom_codo",
+          "Recomendacion": "Podría aumentar ligeramente el rango de movimiento del codo para una contracción completa."
+        },
+        {
+          "Parametro": "velocidad_media_codo",
+          "Recomendacion": "El ritmo fue un poco pausado. Si le cuesta mucho, considere bajar ligeramente el peso."
+        }
+      ]
+    },
+    {
+      "rep_num": 8,
+      "inicio_seg": 26.33,
+      "fin_seg": 29.57,
+      "calidad": "Correcta",
+      "score": 78.26,
+      "recomendaciones": [
+        {
+          "Parametro": "rom_codo",
+          "Recomendacion": "Podría aumentar ligeramente el rango de movimiento del codo para una contracción completa."
+        },
+        {
+          "Parametro": "velocidad_media_codo",
+          "Recomendacion": "El ritmo fue un poco pausado. Si le cuesta mucho, considere bajar ligeramente el peso."
+        }
+      ]
+    }
+  ]
+}

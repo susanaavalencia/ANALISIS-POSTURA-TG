@@ -1,0 +1,112 @@
+{
+  "video_url": "http://100.64.23.48:8000/static/video_in_2cc89376_Postura_Overlay.mp4",
+  "video_url_negro": "http://100.64.23.48:8000/None",
+  "repeticiones": [
+    {
+      "rep_num": 1,
+      "inicio_seg": 0.0,
+      "fin_seg": 4.07,
+      "calidad": "Correcta",
+      "score": 88.79,
+      "recomendaciones": [
+        {
+          "Parametro": "rom_codo",
+          "Recomendacion": "Casi hiperextiende el codo. Mantenga un control articular un poco más estricto al finalizar."
+        },
+        {
+          "Parametro": "profundidad_descenso",
+          "Recomendacion": "Podría ganar un poco más de rango descendiendo un par de centímetros más."
+        }
+      ]
+    },
+    {
+      "rep_num": 2,
+      "inicio_seg": 4.07,
+      "fin_seg": 7.57,
+      "calidad": "Correcta",
+      "score": 93.49,
+      "recomendaciones": [
+        {
+          "Parametro": "desplazamiento_horizontal_barra",
+          "Recomendacion": "La trayectoria de la barra fue ligeramente curva. Intente empujar en línea totalmente vertical."
+        }
+      ]
+    },
+    {
+      "rep_num": 3,
+      "inicio_seg": 7.57,
+      "fin_seg": 11.1,
+      "calidad": "Correcta",
+      "score": 93.22,
+      "recomendaciones": []
+    },
+    {
+      "rep_num": 4,
+      "inicio_seg": 11.1,
+      "fin_seg": 14.6,
+      "calidad": "Correcta",
+      "score": 92.66,
+      "recomendaciones": [
+        {
+          "Parametro": "desplazamiento_horizontal_barra",
+          "Recomendacion": "Buena línea de empuje."
+        }
+      ]
+    },
+    {
+      "rep_num": 5,
+      "inicio_seg": 14.6,
+      "fin_seg": 18.13,
+      "calidad": "Correcta",
+      "score": 94.21,
+      "recomendaciones": [
+        {
+          "Parametro": "desplazamiento_horizontal_barra",
+          "Recomendacion": "La trayectoria de la barra fue ligeramente curva. Intente empujar en línea totalmente vertical."
+        }
+      ]
+    },
+    {
+      "rep_num": 6,
+      "inicio_seg": 18.13,
+      "fin_seg": 21.47,
+      "calidad": "Correcta",
+      "score": 92.82,
+      "recomendaciones": []
+    },
+    {
+      "rep_num": 7,
+      "inicio_seg": 21.47,
+      "fin_seg": 25.0,
+      "calidad": "Correcta",
+      "score": 86.18,
+      "recomendaciones": [
+        {
+          "Parametro": "rom_codo",
+          "Recomendacion": "Casi hiperextiende el codo. Mantenga un control articular un poco más estricto al finalizar."
+        },
+        {
+          "Parametro": "profundidad_descenso",
+          "Recomendacion": "Podría ganar un poco más de rango descendiendo un par de centímetros más."
+        }
+      ]
+    },
+    {
+      "rep_num": 8,
+      "inicio_seg": 25.0,
+      "fin_seg": 28.7,
+      "calidad": "Correcta",
+      "score": 88.32,
+      "recomendaciones": [
+        {
+          "Parametro": "rom_codo",
+          "Recomendacion": "Casi hiperextiende el codo. Mantenga un control articular un poco más estricto al finalizar."
+        },
+        {
+          "Parametro": "profundidad_descenso",
+          "Recomendacion": "Podría ganar un poco más de rango descendiendo un par de centímetros más."
+        }
+      ]
+    }
+  ]
+}

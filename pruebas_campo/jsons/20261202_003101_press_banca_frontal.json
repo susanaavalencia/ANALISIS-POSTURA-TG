@@ -1,0 +1,105 @@
+{
+  "video_url": "http://100.64.23.48:8000/static/video_in_6b127b60_Postura_Overlay.mp4",
+  "video_url_negro": "http://100.64.23.48:8000/None",
+  "repeticiones": [
+    {
+      "rep_num": 1,
+      "inicio_seg": 2.57,
+      "fin_seg": 5.8,
+      "calidad": "Correcta",
+      "score": 90.81,
+      "recomendaciones": [
+        {
+          "Parametro": "simetria_munecas",
+          "Recomendacion": "Procure mantener una alineación más uniforme de las muñecas."
+        }
+      ]
+    },
+    {
+      "rep_num": 2,
+      "inicio_seg": 5.8,
+      "fin_seg": 8.97,
+      "calidad": "Correcta",
+      "score": 90.1,
+      "recomendaciones": [
+        {
+          "Parametro": "simetria_munecas",
+          "Recomendacion": "Procure mantener una alineación más uniforme de las muñecas."
+        }
+      ]
+    },
+    {
+      "rep_num": 3,
+      "inicio_seg": 8.97,
+      "fin_seg": 12.53,
+      "calidad": "Correcta",
+      "score": 89.63,
+      "recomendaciones": [
+        {
+          "Parametro": "simetria_munecas",
+          "Recomendacion": "Procure mantener una alineación más uniforme de las muñecas."
+        }
+      ]
+    },
+    {
+      "rep_num": 4,
+      "inicio_seg": 12.53,
+      "fin_seg": 16.1,
+      "calidad": "Correcta",
+      "score": 89.19,
+      "recomendaciones": [
+        {
+          "Parametro": "simetria_munecas",
+          "Recomendacion": "Procure mantener una alineación más uniforme de las muñecas."
+        }
+      ]
+    },
+    {
+      "rep_num": 5,
+      "inicio_seg": 16.1,
+      "fin_seg": 19.6,
+      "calidad": "Correcta",
+      "score": 89.12,
+      "recomendaciones": [
+        {
+          "Parametro": "simetria_munecas",
+          "Recomendacion": "Procure mantener una alineación más uniforme de las muñecas."
+        }
+      ]
+    },
+    {
+      "rep_num": 6,
+      "inicio_seg": 19.6,
+      "fin_seg": 23.33,
+      "calidad": "Correcta",
+      "score": 83.74,
+      "recomendaciones": [
+        {
+          "Parametro": "simetria_munecas",
+          "Recomendacion": "Procure mantener una alineación más uniforme de las muñecas."
+        },
+        {
+          "Parametro": "max_dif_altura_munecas",
+          "Recomendacion": "Puede mejorar la alineación vertical milimétrica de las muñecas."
+        }
+      ]
+    },
+    {
+      "rep_num": 7,
+      "inicio_seg": 23.33,
+      "fin_seg": 26.57,
+      "calidad": "Correcta",
+      "score": 80.84,
+      "recomendaciones": [
+        {
+          "Parametro": "simetria_munecas",
+          "Recomendacion": "Procure mantener una alineación más uniforme de las muñecas."
+        },
+        {
+          "Parametro": "max_dif_altura_munecas",
+          "Recomendacion": "Puede mejorar la alineación vertical milimétrica de las muñecas."
+        }
+      ]
+    }
+  ]
+}

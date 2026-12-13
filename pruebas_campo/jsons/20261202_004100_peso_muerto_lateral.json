@@ -1,0 +1,122 @@
+{
+  "video_url": "http://100.64.23.48:8000/static/video_in_420ef6e1_Postura_Overlay.mp4",
+  "video_url_negro": "http://100.64.23.48:8000/None",
+  "repeticiones": [
+    {
+      "rep_num": 1,
+      "inicio_seg": 0.23,
+      "fin_seg": 3.13,
+      "calidad": "Correcta",
+      "score": 91.68,
+      "recomendaciones": [
+        {
+          "Parametro": "distancia_mano_rodilla",
+          "Recomendacion": "La barra se separó ligeramente de sus muslos/espinillas. Manténgala rozando el cuerpo."
+        }
+      ]
+    },
+    {
+      "rep_num": 2,
+      "inicio_seg": 3.13,
+      "fin_seg": 6.67,
+      "calidad": "Correcta",
+      "score": 96.28,
+      "recomendaciones": [
+        {
+          "Parametro": "Sin observaciones",
+          "Recomendacion": "Todos los indicadores biomecánicos se encuentran dentro de los rangos de referencia."
+        }
+      ]
+    },
+    {
+      "rep_num": 3,
+      "inicio_seg": 6.67,
+      "fin_seg": 10.0,
+      "calidad": "Correcta",
+      "score": 95.85,
+      "recomendaciones": [
+        {
+          "Parametro": "Sin observaciones",
+          "Recomendacion": "Todos los indicadores biomecánicos se encuentran dentro de los rangos de referencia."
+        }
+      ]
+    },
+    {
+      "rep_num": 4,
+      "inicio_seg": 10.0,
+      "fin_seg": 13.63,
+      "calidad": "Correcta",
+      "score": 96.82,
+      "recomendaciones": [
+        {
+          "Parametro": "Sin observaciones",
+          "Recomendacion": "Todos los indicadores biomecánicos se encuentran dentro de los rangos de referencia."
+        }
+      ]
+    },
+    {
+      "rep_num": 5,
+      "inicio_seg": 13.63,
+      "fin_seg": 17.27,
+      "calidad": "Incorrecta",
+      "score": 28.01,
+      "recomendaciones": [
+        {
+          "Parametro": "angulo_min_cadera",
+          "Recomendacion": "Está inclinando el tronco demasiado hacia adelante (dominancia de cadera). Mantenga el pecho arriba."
+        },
+        {
+          "Parametro": "distancia_mano_rodilla",
+          "Recomendacion": "La barra está muy alejada de las piernas (alto riesgo lumbar). Manténgala raspando o muy pegada al cuerpo."
+        }
+      ]
+    },
+    {
+      "rep_num": 6,
+      "inicio_seg": 17.27,
+      "fin_seg": 20.97,
+      "calidad": "Incorrecta",
+      "score": 28.41,
+      "recomendaciones": [
+        {
+          "Parametro": "angulo_min_cadera",
+          "Recomendacion": "Está inclinando el tronco demasiado hacia adelante (dominancia de cadera). Mantenga el pecho arriba."
+        },
+        {
+          "Parametro": "distancia_mano_rodilla",
+          "Recomendacion": "La barra está muy alejada de las piernas (alto riesgo lumbar). Manténgala raspando o muy pegada al cuerpo."
+        }
+      ]
+    },
+    {
+      "rep_num": 7,
+      "inicio_seg": 20.97,
+      "fin_seg": 24.87,
+      "calidad": "Incorrecta",
+      "score": 29.36,
+      "recomendaciones": [
+        {
+          "Parametro": "angulo_min_cadera",
+          "Recomendacion": "Está inclinando el tronco demasiado hacia adelante (dominancia de cadera). Mantenga el pecho arriba."
+        },
+        {
+          "Parametro": "distancia_mano_rodilla",
+          "Recomendacion": "La barra está muy alejada de las piernas (alto riesgo lumbar). Manténgala raspando o muy pegada al cuerpo."
+        }
+      ]
+    },
+    {
+      "rep_num": 8,
+      "inicio_seg": 24.87,
+      "fin_seg": 28.5,
+      "calidad": "Incorrecta",
+      "score": 41.12,
+      "recomendaciones": [
+        {
+          "Parametro": "angulo_min_cadera",
+          "Recomendacion": "Está inclinando el tronco demasiado hacia adelante (dominancia de cadera). Mantenga el pecho arriba."
+        }
+      ]
+    }
+  ]
+}

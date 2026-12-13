@@ -9,6 +9,7 @@ desktop.ini
 *.PNG
 *.mp4
 *.mov
+*zip
 data/
 venv/
 static/

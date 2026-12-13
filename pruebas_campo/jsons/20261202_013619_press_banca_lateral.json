@@ -1,0 +1,198 @@
+{
+  "video_url": "http://100.64.23.48:8000/static/video_in_c47361da_Postura_Overlay.mp4",
+  "video_url_negro": "http://100.64.23.48:8000/None",
+  "repeticiones": [
+    {
+      "rep_num": 1,
+      "inicio_seg": 0.2,
+      "fin_seg": 3.13,
+      "calidad": "Incorrecta",
+      "score": 28.19,
+      "recomendaciones": [
+        {
+          "Parametro": "rom_codo",
+          "Recomendacion": "Está hiperextendiendo el codo al final del movimiento. Mantenga una micro-flexión articular por seguridad."
+        },
+        {
+          "Parametro": "velocidad_media_codo",
+          "Recomendacion": "El movimiento es demasiado rápido por inercia. Realice el movimiento de forma más controlada (sobre todo al bajar)."
+        },
+        {
+          "Parametro": "profundidad_descenso",
+          "Recomendacion": "El recorrido es incompleto. Controle la profundidad bajando un poco más."
+        },
+        {
+          "Parametro": "trayectoria_horizontal_barra",
+          "Recomendacion": "Evite desplazamientos horizontales innecesarios. La fuerza debe ir en línea recta."
+        }
+      ]
+    },
+    {
+      "rep_num": 2,
+      "inicio_seg": 3.13,
+      "fin_seg": 6.83,
+      "calidad": "Incorrecta",
+      "score": 25.71,
+      "recomendaciones": [
+        {
+          "Parametro": "rom_codo",
+          "Recomendacion": "Está hiperextendiendo el codo al final del movimiento. Mantenga una micro-flexión articular por seguridad."
+        },
+        {
+          "Parametro": "velocidad_media_codo",
+          "Recomendacion": "El movimiento es demasiado rápido por inercia. Realice el movimiento de forma más controlada (sobre todo al bajar)."
+        },
+        {
+          "Parametro": "ratio_pecho_abdomen",
+          "Recomendacion": "La barra está bajando demasiado hacia el estómago. Suba el punto de contacto hacia el pecho medio/bajo."
+        },
+        {
+          "Parametro": "desplazamiento_horizontal_barra",
+          "Recomendacion": "Mantenga el control vertical de la barra a lo largo de todo el empuje."
+        }
+      ]
+    },
+    {
+      "rep_num": 3,
+      "inicio_seg": 6.83,
+      "fin_seg": 9.83,
+      "calidad": "Incorrecta",
+      "score": 28.21,
+      "recomendaciones": [
+        {
+          "Parametro": "rom_codo",
+          "Recomendacion": "Está hiperextendiendo el codo al final del movimiento. Mantenga una micro-flexión articular por seguridad."
+        },
+        {
+          "Parametro": "velocidad_media_codo",
+          "Recomendacion": "El movimiento es demasiado rápido por inercia. Realice el movimiento de forma más controlada (sobre todo al bajar)."
+        },
+        {
+          "Parametro": "ratio_pecho_abdomen",
+          "Recomendacion": "La barra está bajando demasiado hacia el estómago. Suba el punto de contacto hacia el pecho medio/bajo."
+        },
+        {
+          "Parametro": "desplazamiento_horizontal_barra",
+          "Recomendacion": "Mantenga el control vertical de la barra a lo largo de todo el empuje."
+        }
+      ]
+    },
+    {
+      "rep_num": 4,
+      "inicio_seg": 9.83,
+      "fin_seg": 14.1,
+      "calidad": "Incorrecta",
+      "score": 28.96,
+      "recomendaciones": [
+        {
+          "Parametro": "rom_codo",
+          "Recomendacion": "Está hiperextendiendo el codo al final del movimiento. Mantenga una micro-flexión articular por seguridad."
+        },
+        {
+          "Parametro": "velocidad_media_codo",
+          "Recomendacion": "El movimiento es demasiado rápido por inercia. Realice el movimiento de forma más controlada (sobre todo al bajar)."
+        },
+        {
+          "Parametro": "ratio_pecho_abdomen",
+          "Recomendacion": "La barra está bajando demasiado hacia el estómago. Suba el punto de contacto hacia el pecho medio/bajo."
+        },
+        {
+          "Parametro": "desplazamiento_horizontal_barra",
+          "Recomendacion": "Mantenga el control vertical de la barra a lo largo de todo el empuje."
+        }
+      ]
+    },
+    {
+      "rep_num": 5,
+      "inicio_seg": 14.1,
+      "fin_seg": 17.1,
+      "calidad": "Incorrecta",
+      "score": 28.7,
+      "recomendaciones": [
+        {
+          "Parametro": "rom_codo",
+          "Recomendacion": "Está hiperextendiendo el codo al final del movimiento. Mantenga una micro-flexión articular por seguridad."
+        },
+        {
+          "Parametro": "velocidad_media_codo",
+          "Recomendacion": "El movimiento es demasiado rápido por inercia. Realice el movimiento de forma más controlada (sobre todo al bajar)."
+        },
+        {
+          "Parametro": "ratio_pecho_abdomen",
+          "Recomendacion": "La barra está bajando demasiado hacia el estómago. Suba el punto de contacto hacia el pecho medio/bajo."
+        },
+        {
+          "Parametro": "desplazamiento_horizontal_barra",
+          "Recomendacion": "Mantenga el control vertical de la barra a lo largo de todo el empuje."
+        }
+      ]
+    },
+    {
+      "rep_num": 6,
+      "inicio_seg": 17.1,
+      "fin_seg": 20.67,
+      "calidad": "Incorrecta",
+      "score": 27.18,
+      "recomendaciones": [
+        {
+          "Parametro": "rom_codo",
+          "Recomendacion": "Está hiperextendiendo el codo al final del movimiento. Mantenga una micro-flexión articular por seguridad."
+        },
+        {
+          "Parametro": "velocidad_media_codo",
+          "Recomendacion": "El movimiento es demasiado rápido por inercia. Realice el movimiento de forma más controlada (sobre todo al bajar)."
+        },
+        {
+          "Parametro": "ratio_pecho_abdomen",
+          "Recomendacion": "La barra está bajando demasiado hacia el estómago. Suba el punto de contacto hacia el pecho medio/bajo."
+        },
+        {
+          "Parametro": "desplazamiento_horizontal_barra",
+          "Recomendacion": "Mantenga el control vertical de la barra a lo largo de todo el empuje."
+        }
+      ]
+    },
+    {
+      "rep_num": 7,
+      "inicio_seg": 20.67,
+      "fin_seg": 24.87,
+      "calidad": "Correcta",
+      "score": 87.87,
+      "recomendaciones": [
+        {
+          "Parametro": "profundidad_descenso",
+          "Recomendacion": "Podría ganar un poco más de rango descendiendo un par de centímetros más."
+        },
+        {
+          "Parametro": "desplazamiento_horizontal_barra",
+          "Recomendacion": "Buena línea de empuje."
+        }
+      ]
+    },
+    {
+      "rep_num": 8,
+      "inicio_seg": 24.9,
+      "fin_seg": 28.73,
+      "calidad": "Incorrecta",
+      "score": 28.73,
+      "recomendaciones": [
+        {
+          "Parametro": "rom_codo",
+          "Recomendacion": "Está hiperextendiendo el codo al final del movimiento. Mantenga una micro-flexión articular por seguridad."
+        },
+        {
+          "Parametro": "ratio_pecho_abdomen",
+          "Recomendacion": "La barra está bajando demasiado hacia el estómago. Suba el punto de contacto hacia el pecho medio/bajo."
+        },
+        {
+          "Parametro": "desplazamiento_horizontal_barra",
+          "Recomendacion": "Mantenga el control vertical de la barra a lo largo de todo el empuje."
+        },
+        {
+          "Parametro": "profundidad_descenso",
+          "Recomendacion": "El recorrido es incompleto. Controle la profundidad bajando un poco más."
+        }
+      ]
+    }
+  ]
+}

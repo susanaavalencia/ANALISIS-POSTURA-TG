@@ -1,0 +1,142 @@
+{
+  "video_url": "http://100.64.23.48:8000/static/video_in_8220d906_Postura_Overlay.mp4",
+  "video_url_negro": "http://100.64.23.48:8000/None",
+  "repeticiones": [
+    {
+      "rep_num": 1,
+      "inicio_seg": 0.6,
+      "fin_seg": 4.13,
+      "calidad": "Correcta",
+      "score": 91.65,
+      "recomendaciones": [
+        {
+          "Parametro": "max_asimetria_piernas",
+          "Recomendacion": "Existe una levísima diferencia en la distribución del peso entre los pies."
+        },
+        {
+          "Parametro": "simetria_hombros",
+          "Recomendacion": "Se observa una levísima asimetría en los hombros. Intente mantenerlos parejos."
+        }
+      ]
+    },
+    {
+      "rep_num": 2,
+      "inicio_seg": 4.13,
+      "fin_seg": 7.3,
+      "calidad": "Correcta",
+      "score": 89.18,
+      "recomendaciones": [
+        {
+          "Parametro": "max_asimetria_piernas",
+          "Recomendacion": "Existe una levísima diferencia en la distribución del peso entre los pies."
+        },
+        {
+          "Parametro": "max_inclinacion_caderas",
+          "Recomendacion": "Rotación pélvica controlada."
+        }
+      ]
+    },
+    {
+      "rep_num": 3,
+      "inicio_seg": 7.3,
+      "fin_seg": 10.5,
+      "calidad": "Correcta",
+      "score": 90.76,
+      "recomendaciones": [
+        {
+          "Parametro": "max_inclinacion_caderas",
+          "Recomendacion": "Rotación pélvica controlada."
+        },
+        {
+          "Parametro": "max_desplazamiento_lateral",
+          "Recomendacion": "Hubo un micro-desplazamiento lateral del cuerpo. Mantenga fuerte el abdomen."
+        }
+      ]
+    },
+    {
+      "rep_num": 4,
+      "inicio_seg": 10.5,
+      "fin_seg": 13.9,
+      "calidad": "Correcta",
+      "score": 85.36,
+      "recomendaciones": [
+        {
+          "Parametro": "max_inclinacion_barra",
+          "Recomendacion": "La barra estuvo bastante nivelada."
+        },
+        {
+          "Parametro": "max_inclinacion_caderas",
+          "Recomendacion": "Rotación pélvica controlada."
+        }
+      ]
+    },
+    {
+      "rep_num": 5,
+      "inicio_seg": 13.9,
+      "fin_seg": 17.47,
+      "calidad": "Correcta",
+      "score": 89.61,
+      "recomendaciones": [
+        {
+          "Parametro": "max_asimetria_piernas",
+          "Recomendacion": "Existe una levísima diferencia en la distribución del peso entre los pies."
+        },
+        {
+          "Parametro": "max_inclinacion_caderas",
+          "Recomendacion": "Rotación pélvica controlada."
+        }
+      ]
+    },
+    {
+      "rep_num": 6,
+      "inicio_seg": 17.47,
+      "fin_seg": 20.77,
+      "calidad": "Correcta",
+      "score": 92.66,
+      "recomendaciones": [
+        {
+          "Parametro": "max_inclinacion_caderas",
+          "Recomendacion": "Rotación pélvica controlada."
+        },
+        {
+          "Parametro": "max_asimetria_piernas",
+          "Recomendacion": "Existe una levísima diferencia en la distribución del peso entre los pies."
+        }
+      ]
+    },
+    {
+      "rep_num": 7,
+      "inicio_seg": 20.77,
+      "fin_seg": 24.3,
+      "calidad": "Correcta",
+      "score": 85.32,
+      "recomendaciones": [
+        {
+          "Parametro": "max_inclinacion_caderas",
+          "Recomendacion": "Rotación pélvica controlada."
+        },
+        {
+          "Parametro": "max_asimetria_piernas",
+          "Recomendacion": "Existe una levísima diferencia en la distribución del peso entre los pies."
+        }
+      ]
+    },
+    {
+      "rep_num": 8,
+      "inicio_seg": 24.3,
+      "fin_seg": 27.43,
+      "calidad": "Correcta",
+      "score": 90.32,
+      "recomendaciones": [
+        {
+          "Parametro": "max_asimetria_piernas",
+          "Recomendacion": "Existe una levísima diferencia en la distribución del peso entre los pies."
+        },
+        {
+          "Parametro": "simetria_hombros",
+          "Recomendacion": "Se observa una levísima asimetría en los hombros. Intente mantenerlos parejos."
+        }
+      ]
+    }
+  ]
+}

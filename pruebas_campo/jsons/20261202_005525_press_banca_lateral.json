@@ -1,0 +1,153 @@
+{
+  "video_url": "http://100.64.23.48:8000/static/video_in_25017d6f_Postura_Overlay.mp4",
+  "video_url_negro": "http://100.64.23.48:8000/None",
+  "repeticiones": [
+    {
+      "rep_num": 1,
+      "inicio_seg": 0.0,
+      "fin_seg": 3.57,
+      "calidad": "Incorrecta",
+      "score": 35.92,
+      "recomendaciones": [
+        {
+          "Parametro": "velocidad_media_codo",
+          "Recomendacion": "El movimiento es excesivamente lento (posible fatiga o peso excesivo). Mantenga un ritmo fluido."
+        },
+        {
+          "Parametro": "desplazamiento_horizontal_barra",
+          "Recomendacion": "Mantenga el control vertical de la barra a lo largo de todo el empuje."
+        },
+        {
+          "Parametro": "profundidad_descenso",
+          "Recomendacion": "El descenso es demasiado profundo y podría comprometer la técnica pélvica. Reduzca el rango."
+        }
+      ]
+    },
+    {
+      "rep_num": 2,
+      "inicio_seg": 3.57,
+      "fin_seg": 6.33,
+      "calidad": "Incorrecta",
+      "score": 29.93,
+      "recomendaciones": [
+        {
+          "Parametro": "rom_codo",
+          "Recomendacion": "El rango de movimiento es muy corto (media repetición). Estire y contraiga el brazo completamente."
+        },
+        {
+          "Parametro": "ratio_pecho_abdomen",
+          "Recomendacion": "La barra está bajando muy cerca del cuello o clavícula. Bájela hacia la línea media del pecho."
+        },
+        {
+          "Parametro": "velocidad_media_codo",
+          "Recomendacion": "El movimiento es excesivamente lento (posible fatiga o peso excesivo). Mantenga un ritmo fluido."
+        },
+        {
+          "Parametro": "desplazamiento_horizontal_barra",
+          "Recomendacion": "La barra se desplaza mucho hacia adelante o atrás. Oblíguese a mantener una trayectoria vertical."
+        }
+      ]
+    },
+    {
+      "rep_num": 3,
+      "inicio_seg": 6.33,
+      "fin_seg": 8.97,
+      "calidad": "Correcta",
+      "score": 77.71,
+      "recomendaciones": [
+        {
+          "Parametro": "rom_codo",
+          "Recomendacion": "Podría aumentar ligeramente el rango de movimiento del codo para una contracción completa."
+        },
+        {
+          "Parametro": "ratio_pecho_abdomen",
+          "Recomendacion": "La barra tocó ligeramente alto en el pecho. Ajuste milimétricamente hacia abajo."
+        }
+      ]
+    },
+    {
+      "rep_num": 4,
+      "inicio_seg": 8.97,
+      "fin_seg": 12.83,
+      "calidad": "Incorrecta",
+      "score": 33.25,
+      "recomendaciones": [
+        {
+          "Parametro": "rom_codo",
+          "Recomendacion": "El rango de movimiento es muy corto (media repetición). Estire y contraiga el brazo completamente."
+        },
+        {
+          "Parametro": "ratio_pecho_abdomen",
+          "Recomendacion": "La barra está bajando muy cerca del cuello o clavícula. Bájela hacia la línea media del pecho."
+        },
+        {
+          "Parametro": "velocidad_media_codo",
+          "Recomendacion": "El movimiento es excesivamente lento (posible fatiga o peso excesivo). Mantenga un ritmo fluido."
+        },
+        {
+          "Parametro": "desplazamiento_horizontal_barra",
+          "Recomendacion": "La barra se desplaza mucho hacia adelante o atrás. Oblíguese a mantener una trayectoria vertical."
+        }
+      ]
+    },
+    {
+      "rep_num": 5,
+      "inicio_seg": 12.83,
+      "fin_seg": 15.8,
+      "calidad": "Correcta",
+      "score": 72.37,
+      "recomendaciones": [
+        {
+          "Parametro": "rom_codo",
+          "Recomendacion": "Podría aumentar ligeramente el rango de movimiento del codo para una contracción completa."
+        },
+        {
+          "Parametro": "ratio_pecho_abdomen",
+          "Recomendacion": "La barra tocó ligeramente alto en el pecho. Ajuste milimétricamente hacia abajo."
+        }
+      ]
+    },
+    {
+      "rep_num": 6,
+      "inicio_seg": 15.8,
+      "fin_seg": 18.9,
+      "calidad": "Correcta",
+      "score": 87.3,
+      "recomendaciones": [
+        {
+          "Parametro": "rom_codo",
+          "Recomendacion": "Podría aumentar ligeramente el rango de movimiento del codo para una contracción completa."
+        },
+        {
+          "Parametro": "profundidad_descenso",
+          "Recomendacion": "Excelente profundidad, solo vigile no pasar su rango natural de flexibilidad."
+        }
+      ]
+    },
+    {
+      "rep_num": 7,
+      "inicio_seg": 19.23,
+      "fin_seg": 24.03,
+      "calidad": "Incorrecta",
+      "score": 34.58,
+      "recomendaciones": [
+        {
+          "Parametro": "rom_codo",
+          "Recomendacion": "El rango de movimiento es muy corto (media repetición). Estire y contraiga el brazo completamente."
+        },
+        {
+          "Parametro": "ratio_pecho_abdomen",
+          "Recomendacion": "La barra está bajando muy cerca del cuello o clavícula. Bájela hacia la línea media del pecho."
+        },
+        {
+          "Parametro": "velocidad_media_codo",
+          "Recomendacion": "El movimiento es excesivamente lento (posible fatiga o peso excesivo). Mantenga un ritmo fluido."
+        },
+        {
+          "Parametro": "desplazamiento_horizontal_barra",
+          "Recomendacion": "La barra se desplaza mucho hacia adelante o atrás. Oblíguese a mantener una trayectoria vertical."
+        }
+      ]
+    }
+  ]
+}

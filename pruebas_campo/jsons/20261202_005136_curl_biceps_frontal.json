@@ -1,0 +1,129 @@
+{
+  "video_url": "http://100.64.23.48:8000/static/video_in_b7c0224b_Postura_Overlay.mp4",
+  "video_url_negro": "http://100.64.23.48:8000/None",
+  "repeticiones": [
+    {
+      "rep_num": 1,
+      "inicio_seg": 0.9,
+      "fin_seg": 3.97,
+      "calidad": "Incorrecta",
+      "score": 36.97,
+      "recomendaciones": [
+        {
+          "Parametro": "simetria_munecas",
+          "Recomendacion": "Procure mantener una alineación más uniforme de las muñecas."
+        },
+        {
+          "Parametro": "simetria_codos",
+          "Recomendacion": "Puede mejorar ligeramente la sincronización de los codos."
+        }
+      ]
+    },
+    {
+      "rep_num": 2,
+      "inicio_seg": 4.23,
+      "fin_seg": 8.5,
+      "calidad": "Correcta",
+      "score": 92.03,
+      "recomendaciones": []
+    },
+    {
+      "rep_num": 3,
+      "inicio_seg": 8.5,
+      "fin_seg": 12.77,
+      "calidad": "Correcta",
+      "score": 88.35,
+      "recomendaciones": [
+        {
+          "Parametro": "simetria_munecas",
+          "Recomendacion": "Procure mantener una alineación más uniforme de las muñecas."
+        },
+        {
+          "Parametro": "simetria_hombros",
+          "Recomendacion": "La ejecución es adecuada; procure alinear un poco mejor los hombros."
+        }
+      ]
+    },
+    {
+      "rep_num": 4,
+      "inicio_seg": 13.07,
+      "fin_seg": 17.37,
+      "calidad": "Correcta",
+      "score": 88.61,
+      "recomendaciones": [
+        {
+          "Parametro": "simetria_munecas",
+          "Recomendacion": "Procure mantener una alineación más uniforme de las muñecas."
+        },
+        {
+          "Parametro": "simetria_hombros",
+          "Recomendacion": "La ejecución es adecuada; procure alinear un poco mejor los hombros."
+        }
+      ]
+    },
+    {
+      "rep_num": 5,
+      "inicio_seg": 17.5,
+      "fin_seg": 22.43,
+      "calidad": "Correcta",
+      "score": 92.44,
+      "recomendaciones": [
+        {
+          "Parametro": "simetria_codos",
+          "Recomendacion": "Hubo una pequeña falta de sincronización entre los codos al subir."
+        }
+      ]
+    },
+    {
+      "rep_num": 6,
+      "inicio_seg": 22.43,
+      "fin_seg": 26.5,
+      "calidad": "Correcta",
+      "score": 81.61,
+      "recomendaciones": [
+        {
+          "Parametro": "simetria_munecas",
+          "Recomendacion": "Procure mantener una alineación más uniforme de las muñecas."
+        },
+        {
+          "Parametro": "simetria_hombros",
+          "Recomendacion": "La ejecución es adecuada; procure alinear un poco mejor los hombros."
+        }
+      ]
+    },
+    {
+      "rep_num": 7,
+      "inicio_seg": 26.5,
+      "fin_seg": 31.2,
+      "calidad": "Correcta",
+      "score": 90.51,
+      "recomendaciones": [
+        {
+          "Parametro": "simetria_munecas",
+          "Recomendacion": "Procure mantener una alineación más uniforme de las muñecas."
+        },
+        {
+          "Parametro": "simetria_hombros",
+          "Recomendacion": "La ejecución es adecuada; procure alinear un poco mejor los hombros."
+        }
+      ]
+    },
+    {
+      "rep_num": 8,
+      "inicio_seg": 33.17,
+      "fin_seg": 36.47,
+      "calidad": "Correcta",
+      "score": 77.83,
+      "recomendaciones": [
+        {
+          "Parametro": "simetria_munecas",
+          "Recomendacion": "Procure mantener una alineación más uniforme de las muñecas."
+        },
+        {
+          "Parametro": "simetria_hombros",
+          "Recomendacion": "La ejecución es adecuada; procure alinear un poco mejor los hombros."
+        }
+      ]
+    }
+  ]
+}

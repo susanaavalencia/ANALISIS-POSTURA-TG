@@ -1,0 +1,158 @@
+{
+  "video_url": "http://100.64.23.48:8000/static/video_in_b304f3f1_Postura_Overlay.mp4",
+  "video_url_negro": "http://100.64.23.48:8000/None",
+  "repeticiones": [
+    {
+      "rep_num": 1,
+      "inicio_seg": 0.47,
+      "fin_seg": 4.2,
+      "calidad": "Correcta",
+      "score": 89.87,
+      "recomendaciones": [
+        {
+          "Parametro": "simetria_rodillas",
+          "Recomendacion": "Existe una pequeña diferencia entre rodillas que puede corregirse."
+        },
+        {
+          "Parametro": "simetria_hombros",
+          "Recomendacion": "La ejecución es adecuada; procure alinear un poco mejor los hombros."
+        }
+      ]
+    },
+    {
+      "rep_num": 2,
+      "inicio_seg": 4.2,
+      "fin_seg": 7.37,
+      "calidad": "Correcta",
+      "score": 91.62,
+      "recomendaciones": [
+        {
+          "Parametro": "simetria_rodillas",
+          "Recomendacion": "Existe una pequeña diferencia entre rodillas que puede corregirse."
+        },
+        {
+          "Parametro": "simetria_hombros",
+          "Recomendacion": "La ejecución es adecuada; procure alinear un poco mejor los hombros."
+        }
+      ]
+    },
+    {
+      "rep_num": 3,
+      "inicio_seg": 7.37,
+      "fin_seg": 11.0,
+      "calidad": "Correcta",
+      "score": 85.3,
+      "recomendaciones": [
+        {
+          "Parametro": "simetria_rodillas",
+          "Recomendacion": "Existe una pequeña diferencia entre rodillas que puede corregirse."
+        },
+        {
+          "Parametro": "simetria_caderas",
+          "Recomendacion": "Puede mejorar levemente la simetría de la pelvis."
+        }
+      ]
+    },
+    {
+      "rep_num": 4,
+      "inicio_seg": 11.0,
+      "fin_seg": 14.67,
+      "calidad": "Correcta",
+      "score": 88.77,
+      "recomendaciones": [
+        {
+          "Parametro": "simetria_rodillas",
+          "Recomendacion": "Existe una pequeña diferencia entre rodillas que puede corregirse."
+        },
+        {
+          "Parametro": "simetria_hombros",
+          "Recomendacion": "La ejecución es adecuada; procure alinear un poco mejor los hombros."
+        }
+      ]
+    },
+    {
+      "rep_num": 5,
+      "inicio_seg": 14.67,
+      "fin_seg": 18.7,
+      "calidad": "Incorrecta",
+      "score": 29.56,
+      "recomendaciones": [
+        {
+          "Parametro": "simetria_rodillas",
+          "Recomendacion": "Evite compensaciones entre ambas rodillas."
+        },
+        {
+          "Parametro": "simetria_hombros",
+          "Recomendacion": "Procure mantener ambos hombros alineados y el peso nivelado."
+        },
+        {
+          "Parametro": "max_dif_altura_manos",
+          "Recomendacion": "Una mano empuja o tira por encima de la otra. Mantenga ambas a la misma altura."
+        },
+        {
+          "Parametro": "simetria_caderas",
+          "Recomendacion": "Mantenga la pelvis nivelada."
+        }
+      ]
+    },
+    {
+      "rep_num": 6,
+      "inicio_seg": 18.7,
+      "fin_seg": 22.4,
+      "calidad": "Correcta",
+      "score": 81.12,
+      "recomendaciones": [
+        {
+          "Parametro": "simetria_rodillas",
+          "Recomendacion": "Existe una pequeña diferencia entre rodillas que puede corregirse."
+        },
+        {
+          "Parametro": "simetria_hombros",
+          "Recomendacion": "La ejecución es adecuada; procure alinear un poco mejor los hombros."
+        }
+      ]
+    },
+    {
+      "rep_num": 7,
+      "inicio_seg": 22.4,
+      "fin_seg": 26.13,
+      "calidad": "Incorrecta",
+      "score": 34.23,
+      "recomendaciones": [
+        {
+          "Parametro": "max_inclinacion_hombros",
+          "Recomendacion": "Evite inclinarse hacia los lados."
+        },
+        {
+          "Parametro": "simetria_rodillas",
+          "Recomendacion": "Evite compensaciones entre ambas rodillas."
+        },
+        {
+          "Parametro": "simetria_hombros",
+          "Recomendacion": "Procure mantener ambos hombros alineados y el peso nivelado."
+        },
+        {
+          "Parametro": "simetria_caderas",
+          "Recomendacion": "Mantenga la pelvis nivelada."
+        }
+      ]
+    },
+    {
+      "rep_num": 8,
+      "inicio_seg": 26.13,
+      "fin_seg": 29.3,
+      "calidad": "Correcta",
+      "score": 90.63,
+      "recomendaciones": [
+        {
+          "Parametro": "simetria_rodillas",
+          "Recomendacion": "Existe una pequeña diferencia entre rodillas que puede corregirse."
+        },
+        {
+          "Parametro": "simetria_hombros",
+          "Recomendacion": "La ejecución es adecuada; procure alinear un poco mejor los hombros."
+        }
+      ]
+    }
+  ]
+}

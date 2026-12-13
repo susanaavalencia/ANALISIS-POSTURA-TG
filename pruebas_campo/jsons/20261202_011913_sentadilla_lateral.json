@@ -1,0 +1,176 @@
+{
+  "video_url": "http://100.64.23.48:8000/static/video_in_1176854f_Postura_Overlay.mp4",
+  "video_url_negro": "http://100.64.23.48:8000/None",
+  "repeticiones": [
+    {
+      "rep_num": 1,
+      "inicio_seg": 1.6,
+      "fin_seg": 4.57,
+      "calidad": "Correcta",
+      "score": 82.67,
+      "recomendaciones": [
+        {
+          "Parametro": "angulo_min_cadera",
+          "Recomendacion": "La técnica es correcta, aunque bajar un poco más la cadera podría optimizar la activación muscular."
+        },
+        {
+          "Parametro": "angulo_min_rodilla",
+          "Recomendacion": "Podría optimizar el recorrido bajando un poco más (aumente levemente la flexión de rodilla)."
+        }
+      ]
+    },
+    {
+      "rep_num": 2,
+      "inicio_seg": 4.57,
+      "fin_seg": 8.0,
+      "calidad": "Correcta",
+      "score": 91.53,
+      "recomendaciones": [
+        {
+          "Parametro": "angulo_min_cadera",
+          "Recomendacion": "La técnica es correcta, aunque bajar un poco más la cadera podría optimizar la activación muscular."
+        }
+      ]
+    },
+    {
+      "rep_num": 3,
+      "inicio_seg": 8.0,
+      "fin_seg": 10.53,
+      "calidad": "Correcta",
+      "score": 89.12,
+      "recomendaciones": [
+        {
+          "Parametro": "angulo_min_cadera",
+          "Recomendacion": "La técnica es correcta, aunque bajar un poco más la cadera podría optimizar la activación muscular."
+        },
+        {
+          "Parametro": "longitud_torso",
+          "Recomendacion": "Se nota una pequeñísima extensión lumbar. Mantenga el core un poco más apretado."
+        }
+      ]
+    },
+    {
+      "rep_num": 4,
+      "inicio_seg": 10.53,
+      "fin_seg": 13.03,
+      "calidad": "Correcta",
+      "score": 88.59,
+      "recomendaciones": [
+        {
+          "Parametro": "angulo_min_cadera",
+          "Recomendacion": "La técnica es correcta, aunque bajar un poco más la cadera podría optimizar la activación muscular."
+        },
+        {
+          "Parametro": "longitud_torso",
+          "Recomendacion": "Se nota una pequeñísima extensión lumbar. Mantenga el core un poco más apretado."
+        }
+      ]
+    },
+    {
+      "rep_num": 5,
+      "inicio_seg": 13.03,
+      "fin_seg": 16.1,
+      "calidad": "Correcta",
+      "score": 91.87,
+      "recomendaciones": [
+        {
+          "Parametro": "angulo_min_cadera",
+          "Recomendacion": "La técnica es correcta, aunque bajar un poco más la cadera podría optimizar la activación muscular."
+        }
+      ]
+    },
+    {
+      "rep_num": 6,
+      "inicio_seg": 16.1,
+      "fin_seg": 19.03,
+      "calidad": "Incorrecta",
+      "score": 29.03,
+      "recomendaciones": [
+        {
+          "Parametro": "angulo_min_rodilla",
+          "Recomendacion": "Falta profundidad. Intente aumentar la flexión de rodilla durante la fase descendente."
+        },
+        {
+          "Parametro": "angulo_min_cadera",
+          "Recomendacion": "Está inclinando el tronco demasiado hacia adelante (dominancia de cadera). Mantenga el pecho arriba."
+        },
+        {
+          "Parametro": "longitud_torso",
+          "Recomendacion": "La distancia entre su hombro y cadera está variando anormalmente (posible rotación del torso). Baje como un bloque sólido."
+        }
+      ]
+    },
+    {
+      "rep_num": 7,
+      "inicio_seg": 19.03,
+      "fin_seg": 22.5,
+      "calidad": "Correcta",
+      "score": 92.7,
+      "recomendaciones": [
+        {
+          "Parametro": "longitud_torso",
+          "Recomendacion": "Se nota una pequeñísima extensión lumbar. Mantenga el core un poco más apretado."
+        }
+      ]
+    },
+    {
+      "rep_num": 8,
+      "inicio_seg": 22.5,
+      "fin_seg": 28.67,
+      "calidad": "Correcta",
+      "score": 89.39,
+      "recomendaciones": [
+        {
+          "Parametro": "angulo_min_rodilla",
+          "Recomendacion": "La ejecución es adecuada, pero podría limitar ligeramente la profundidad final para no forzar la articulación."
+        },
+        {
+          "Parametro": "angulo_min_cadera",
+          "Recomendacion": "La técnica es correcta, aunque bajar un poco más la cadera podría optimizar la activación muscular."
+        }
+      ]
+    },
+    {
+      "rep_num": 9,
+      "inicio_seg": 28.67,
+      "fin_seg": 31.9,
+      "calidad": "Incorrecta",
+      "score": 27.55,
+      "recomendaciones": [
+        {
+          "Parametro": "angulo_min_cadera",
+          "Recomendacion": "Está inclinando el tronco demasiado hacia adelante (dominancia de cadera). Mantenga el pecho arriba."
+        },
+        {
+          "Parametro": "angulo_min_rodilla",
+          "Recomendacion": "Está flexionando las rodillas en exceso (bajando demasiado). Controle la profundidad para proteger la articulación."
+        },
+        {
+          "Parametro": "longitud_torso",
+          "Recomendacion": "La distancia entre su hombro y cadera está variando anormalmente (posible rotación del torso). Baje como un bloque sólido."
+        }
+      ]
+    },
+    {
+      "rep_num": 10,
+      "inicio_seg": 31.9,
+      "fin_seg": 36.77,
+      "calidad": "Incorrecta",
+      "score": 28.42,
+      "recomendaciones": [
+        {
+          "Parametro": "angulo_min_rodilla",
+          "Recomendacion": "Está flexionando las rodillas en exceso (bajando demasiado). Controle la profundidad para proteger la articulación."
+        },
+        {
+          "Parametro": "angulo_min_cadera",
+          "Recomendacion": "Está inclinando el tronco demasiado hacia adelante (dominancia de cadera). Mantenga el pecho arriba."
+        },
+        {
+          "Parametro": "longitud_torso",
+          "Recomendacion": "La distancia entre su hombro y cadera está variando anormalmente (posible rotación del torso). Baje como un bloque sólido."
+        }
+      ]
+    }
+  ]
+}

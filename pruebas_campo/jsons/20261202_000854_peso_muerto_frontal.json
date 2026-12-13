@@ -1,0 +1,146 @@
+{
+  "video_url": "http://100.64.23.48:8000/static/video_in_faa17972_Postura_Overlay.mp4",
+  "video_url_negro": "http://100.64.23.48:8000/None",
+  "repeticiones": [
+    {
+      "rep_num": 1,
+      "inicio_seg": 0.7,
+      "fin_seg": 5.23,
+      "calidad": "Correcta",
+      "score": 92.46,
+      "recomendaciones": [
+        {
+          "Parametro": "simetria_hombros",
+          "Recomendacion": "Se observa una levísima asimetría en los hombros. Intente mantenerlos parejos."
+        },
+        {
+          "Parametro": "max_dif_altura_rodillas",
+          "Recomendacion": "Intente mantener ambas rodillas a una altura/flexión más uniforme."
+        }
+      ]
+    },
+    {
+      "rep_num": 2,
+      "inicio_seg": 5.23,
+      "fin_seg": 8.9,
+      "calidad": "Correcta",
+      "score": 92.07,
+      "recomendaciones": [
+        {
+          "Parametro": "simetria_hombros",
+          "Recomendacion": "Se observa una levísima asimetría en los hombros. Intente mantenerlos parejos."
+        },
+        {
+          "Parametro": "max_desplazamiento_lateral",
+          "Recomendacion": "Hubo un micro-desplazamiento lateral del cuerpo. Mantenga fuerte el abdomen."
+        }
+      ]
+    },
+    {
+      "rep_num": 3,
+      "inicio_seg": 8.9,
+      "fin_seg": 13.23,
+      "calidad": "Correcta",
+      "score": 88.23,
+      "recomendaciones": [
+        {
+          "Parametro": "simetria_hombros",
+          "Recomendacion": "Se observa una levísima asimetría en los hombros. Intente mantenerlos parejos."
+        },
+        {
+          "Parametro": "max_dif_altura_rodillas",
+          "Recomendacion": "Intente mantener ambas rodillas a una altura/flexión más uniforme."
+        }
+      ]
+    },
+    {
+      "rep_num": 4,
+      "inicio_seg": 13.23,
+      "fin_seg": 17.27,
+      "calidad": "Correcta",
+      "score": 84.61,
+      "recomendaciones": [
+        {
+          "Parametro": "max_dif_altura_rodillas",
+          "Recomendacion": "Intente mantener ambas rodillas a una altura/flexión más uniforme."
+        },
+        {
+          "Parametro": "max_desplazamiento_lateral",
+          "Recomendacion": "Hubo un micro-desplazamiento lateral del cuerpo. Mantenga fuerte el abdomen."
+        }
+      ]
+    },
+    {
+      "rep_num": 5,
+      "inicio_seg": 17.27,
+      "fin_seg": 21.37,
+      "calidad": "Correcta",
+      "score": 92.65,
+      "recomendaciones": [
+        {
+          "Parametro": "max_desplazamiento_lateral",
+          "Recomendacion": "Hubo un micro-desplazamiento lateral del cuerpo. Mantenga fuerte el abdomen."
+        },
+        {
+          "Parametro": "max_dif_altura_rodillas",
+          "Recomendacion": "Intente mantener ambas rodillas a una altura/flexión más uniforme."
+        }
+      ]
+    },
+    {
+      "rep_num": 6,
+      "inicio_seg": 21.37,
+      "fin_seg": 24.9,
+      "calidad": "Correcta",
+      "score": 93.18,
+      "recomendaciones": [
+        {
+          "Parametro": "simetria_hombros",
+          "Recomendacion": "Se observa una levísima asimetría en los hombros. Intente mantenerlos parejos."
+        }
+      ]
+    },
+    {
+      "rep_num": 7,
+      "inicio_seg": 24.9,
+      "fin_seg": 28.6,
+      "calidad": "Correcta",
+      "score": 92.57,
+      "recomendaciones": [
+        {
+          "Parametro": "simetria_hombros",
+          "Recomendacion": "Se observa una levísima asimetría en los hombros. Intente mantenerlos parejos."
+        },
+        {
+          "Parametro": "max_dif_altura_hombros",
+          "Recomendacion": "Se observa una leve diferencia de altura entre hombros."
+        }
+      ]
+    },
+    {
+      "rep_num": 8,
+      "inicio_seg": 28.6,
+      "fin_seg": 32.67,
+      "calidad": "Incorrecta",
+      "score": 38.94,
+      "recomendaciones": [
+        {
+          "Parametro": "simetria_hombros",
+          "Recomendacion": "Existe un desbalance notable entre los hombros. Verifique que su agarre sea simétrico y el peso (barra o mancuernas) esté nivelado."
+        },
+        {
+          "Parametro": "max_dif_altura_rodillas",
+          "Recomendacion": "Una rodilla está cediendo. Controle la estabilidad de ambas rodillas."
+        },
+        {
+          "Parametro": "max_dif_altura_hombros",
+          "Recomendacion": "Un hombro está más alto que el otro (encogimiento). Baje los hombros y estabilice."
+        },
+        {
+          "Parametro": "max_desplazamiento_lateral",
+          "Recomendacion": "Su cuerpo se está yendo de lado durante el esfuerzo. Contraiga el core y evite desplazamientos laterales."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "video_url": "http://100.64.23.48:8000/static/video_in_da52bc5f_Postura_Overlay.mp4",
+  "video_url_negro": "http://100.64.23.48:8000/None",
+  "repeticiones": [
+    {
+      "rep_num": 1,
+      "inicio_seg": 0.5,
+      "fin_seg": 3.87,
+      "calidad": "Correcta",
+      "score": 82.32,
+      "recomendaciones": [
+        {
+          "Parametro": "distancia_media_codo_cadera",
+          "Recomendacion": "El movimiento está bien, mantenga esa firmeza."
+        },
+        {
+          "Parametro": "distancia_media_codo_hombro",
+          "Recomendacion": "Los codos se abrieron un poco. Intente mantenerlos ligeramente más cerca del torso."
+        }
+      ]
+    },
+    {
+      "rep_num": 2,
+      "inicio_seg": 3.87,
+      "fin_seg": 7.27,
+      "calidad": "Correcta",
+      "score": 92.27,
+      "recomendaciones": [
+        {
+          "Parametro": "distancia_media_codo_hombro",
+          "Recomendacion": "Los codos se abrieron un poco. Intente mantenerlos ligeramente más cerca del torso."
+        }
+      ]
+    },
+    {
+      "rep_num": 3,
+      "inicio_seg": 7.27,
+      "fin_seg": 11.2,
+      "calidad": "Correcta",
+      "score": 93.71,
+      "recomendaciones": [
+        {
+          "Parametro": "distancia_media_codo_hombro",
+          "Recomendacion": "Los codos se abrieron un poco. Intente mantenerlos ligeramente más cerca del torso."
+        }
+      ]
+    },
+    {
+      "rep_num": 4,
+      "inicio_seg": 11.2,
+      "fin_seg": 14.83,
+      "calidad": "Correcta",
+      "score": 90.83,
+      "recomendaciones": [
+        {
+          "Parametro": "distancia_media_codo_hombro",
+          "Recomendacion": "Los codos se abrieron un poco. Intente mantenerlos ligeramente más cerca del torso."
+        }
+      ]
+    },
+    {
+      "rep_num": 5,
+      "inicio_seg": 16.53,
+      "fin_seg": 19.47,
+      "calidad": "Correcta",
+      "score": 84.16,
+      "recomendaciones": [
+        {
+          "Parametro": "rom_codo",
+          "Recomendacion": "Casi hiperextiende el codo. Mantenga un control articular un poco más estricto al finalizar."
+        },
+        {
+          "Parametro": "distancia_media_codo_cadera",
+          "Recomendacion": "El movimiento está bien, mantenga esa firmeza."
+        }
+      ]
+    },
+    {
+      "rep_num": 6,
+      "inicio_seg": 20.87,
+      "fin_seg": 23.17,
+      "calidad": "Incorrecta",
+      "score": 36.71,
+      "recomendaciones": [
+        {
+          "Parametro": "velocidad_media_codo",
+          "Recomendacion": "El movimiento es demasiado rápido por inercia. Realice el movimiento de forma más controlada (sobre todo al bajar)."
+        },
+        {
+          "Parametro": "distancia_media_codo_hombro",
+          "Recomendacion": "Los codos están muy separados del torso ('flare'). Acérquelos al cuerpo para proteger los hombros."
+        },
+        {
+          "Parametro": "distancia_media_codo_cadera",
+          "Recomendacion": "El brazo está demasiado tenso contra el cuerpo. Permita un movimiento natural del bíceps."
+        }
+      ]
+    },
+    {
+      "rep_num": 7,
+      "inicio_seg": 23.63,
+      "fin_seg": 27.97,
+      "calidad": "Incorrecta",
+      "score": 36.26,
+      "recomendaciones": [
+        {
+          "Parametro": "distancia_media_codo_hombro",
+          "Recomendacion": "Los codos están muy separados del torso ('flare'). Acérquelos al cuerpo para proteger los hombros."
+        },
+        {
+          "Parametro": "distancia_media_codo_cadera",
+          "Recomendacion": "El brazo está demasiado tenso contra el cuerpo. Permita un movimiento natural del bíceps."
+        }
+      ]
+    },
+    {
+      "rep_num": 8,
+      "inicio_seg": 27.97,
+      "fin_seg": 31.7,
+      "calidad": "Incorrecta",
+      "score": 35.49,
+      "recomendaciones": [
+        {
+          "Parametro": "distancia_media_codo_hombro",
+          "Recomendacion": "Los codos están muy separados del torso ('flare'). Acérquelos al cuerpo para proteger los hombros."
+        }
+      ]
+    }
+  ]
+}

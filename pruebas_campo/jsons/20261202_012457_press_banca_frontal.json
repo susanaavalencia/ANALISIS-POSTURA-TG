@@ -1,0 +1,134 @@
+{
+  "video_url": "http://100.64.23.48:8000/static/video_in_0b80bf0f_Postura_Overlay.mp4",
+  "video_url_negro": "http://100.64.23.48:8000/None",
+  "repeticiones": [
+    {
+      "rep_num": 1,
+      "inicio_seg": 0.0,
+      "fin_seg": 3.2,
+      "calidad": "Correcta",
+      "score": 92.01,
+      "recomendaciones": [
+        {
+          "Parametro": "simetria_munecas",
+          "Recomendacion": "Procure mantener una alineación más uniforme de las muñecas."
+        },
+        {
+          "Parametro": "simetria_hombros",
+          "Recomendacion": "Se observa una levísima asimetría en los hombros. Intente mantenerlos parejos."
+        }
+      ]
+    },
+    {
+      "rep_num": 2,
+      "inicio_seg": 3.2,
+      "fin_seg": 5.77,
+      "calidad": "Correcta",
+      "score": 90.68,
+      "recomendaciones": [
+        {
+          "Parametro": "simetria_hombros",
+          "Recomendacion": "Se observa una levísima asimetría en los hombros. Intente mantenerlos parejos."
+        }
+      ]
+    },
+    {
+      "rep_num": 3,
+      "inicio_seg": 5.77,
+      "fin_seg": 8.17,
+      "calidad": "Correcta",
+      "score": 91.09,
+      "recomendaciones": [
+        {
+          "Parametro": "simetria_codos",
+          "Recomendacion": "Hubo una pequeña falta de sincronización entre los codos al subir."
+        },
+        {
+          "Parametro": "simetria_hombros",
+          "Recomendacion": "Se observa una levísima asimetría en los hombros. Intente mantenerlos parejos."
+        }
+      ]
+    },
+    {
+      "rep_num": 4,
+      "inicio_seg": 8.17,
+      "fin_seg": 11.17,
+      "calidad": "Correcta",
+      "score": 90.75,
+      "recomendaciones": [
+        {
+          "Parametro": "simetria_codos",
+          "Recomendacion": "Hubo una pequeña falta de sincronización entre los codos al subir."
+        },
+        {
+          "Parametro": "simetria_hombros",
+          "Recomendacion": "Se observa una levísima asimetría en los hombros. Intente mantenerlos parejos."
+        }
+      ]
+    },
+    {
+      "rep_num": 5,
+      "inicio_seg": 11.17,
+      "fin_seg": 14.93,
+      "calidad": "Correcta",
+      "score": 90.72,
+      "recomendaciones": [
+        {
+          "Parametro": "simetria_codos",
+          "Recomendacion": "Hubo una pequeña falta de sincronización entre los codos al subir."
+        },
+        {
+          "Parametro": "simetria_hombros",
+          "Recomendacion": "Se observa una levísima asimetría en los hombros. Intente mantenerlos parejos."
+        }
+      ]
+    },
+    {
+      "rep_num": 6,
+      "inicio_seg": 14.93,
+      "fin_seg": 19.17,
+      "calidad": "Correcta",
+      "score": 92.44,
+      "recomendaciones": [
+        {
+          "Parametro": "simetria_hombros",
+          "Recomendacion": "Se observa una levísima asimetría en los hombros. Intente mantenerlos parejos."
+        }
+      ]
+    },
+    {
+      "rep_num": 7,
+      "inicio_seg": 19.17,
+      "fin_seg": 22.97,
+      "calidad": "Incorrecta",
+      "score": 31.19,
+      "recomendaciones": [
+        {
+          "Parametro": "max_dif_altura_munecas",
+          "Recomendacion": "Las muñecas no están niveladas horizontalmente. Ajuste su agarre."
+        },
+        {
+          "Parametro": "simetria_hombros",
+          "Recomendacion": "Existe un desbalance notable entre los hombros. Verifique que su agarre sea simétrico y el peso (barra o mancuernas) esté nivelado."
+        }
+      ]
+    },
+    {
+      "rep_num": 8,
+      "inicio_seg": 23.53,
+      "fin_seg": 27.53,
+      "calidad": "Incorrecta",
+      "score": 36.7,
+      "recomendaciones": [
+        {
+          "Parametro": "simetria_hombros",
+          "Recomendacion": "Existe un desbalance notable entre los hombros. Verifique que su agarre sea simétrico y el peso (barra o mancuernas) esté nivelado."
+        },
+        {
+          "Parametro": "max_dif_altura_munecas",
+          "Recomendacion": "Las muñecas no están niveladas horizontalmente. Ajuste su agarre."
+        }
+      ]
+    }
+  ]
+}

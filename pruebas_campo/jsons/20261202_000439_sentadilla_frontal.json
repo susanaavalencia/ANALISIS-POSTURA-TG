@@ -1,0 +1,138 @@
+{
+  "video_url": "http://100.64.23.48:8000/static/video_in_41e70550_Postura_Overlay.mp4",
+  "video_url_negro": "http://100.64.23.48:8000/None",
+  "repeticiones": [
+    {
+      "rep_num": 1,
+      "inicio_seg": 0.33,
+      "fin_seg": 3.67,
+      "calidad": "Correcta",
+      "score": 88.24,
+      "recomendaciones": [
+        {
+          "Parametro": "max_inclinacion_hombros",
+          "Recomendacion": "Torso estable."
+        },
+        {
+          "Parametro": "simetria_rodillas",
+          "Recomendacion": "Una rodilla rotó imperceptiblemente. Mantenga la tensión en ambas por igual."
+        }
+      ]
+    },
+    {
+      "rep_num": 2,
+      "inicio_seg": 3.67,
+      "fin_seg": 6.97,
+      "calidad": "Correcta",
+      "score": 91.04,
+      "recomendaciones": [
+        {
+          "Parametro": "max_inclinacion_hombros",
+          "Recomendacion": "Torso estable."
+        },
+        {
+          "Parametro": "simetria_rodillas",
+          "Recomendacion": "Una rodilla rotó imperceptiblemente. Mantenga la tensión en ambas por igual."
+        }
+      ]
+    },
+    {
+      "rep_num": 3,
+      "inicio_seg": 6.97,
+      "fin_seg": 10.33,
+      "calidad": "Correcta",
+      "score": 91.15,
+      "recomendaciones": [
+        {
+          "Parametro": "max_inclinacion_hombros",
+          "Recomendacion": "Torso estable."
+        },
+        {
+          "Parametro": "simetria_rodillas",
+          "Recomendacion": "Una rodilla rotó imperceptiblemente. Mantenga la tensión en ambas por igual."
+        }
+      ]
+    },
+    {
+      "rep_num": 4,
+      "inicio_seg": 10.33,
+      "fin_seg": 13.53,
+      "calidad": "Correcta",
+      "score": 86.92,
+      "recomendaciones": [
+        {
+          "Parametro": "max_inclinacion_hombros",
+          "Recomendacion": "Torso estable."
+        },
+        {
+          "Parametro": "simetria_rodillas",
+          "Recomendacion": "Una rodilla rotó imperceptiblemente. Mantenga la tensión en ambas por igual."
+        }
+      ]
+    },
+    {
+      "rep_num": 5,
+      "inicio_seg": 13.53,
+      "fin_seg": 17.53,
+      "calidad": "Correcta",
+      "score": 91.59,
+      "recomendaciones": [
+        {
+          "Parametro": "max_inclinacion_hombros",
+          "Recomendacion": "Torso estable."
+        },
+        {
+          "Parametro": "max_dif_altura_hombros",
+          "Recomendacion": "Se observa una leve diferencia de altura entre hombros."
+        }
+      ]
+    },
+    {
+      "rep_num": 6,
+      "inicio_seg": 17.53,
+      "fin_seg": 20.0,
+      "calidad": "Correcta",
+      "score": 87.15,
+      "recomendaciones": [
+        {
+          "Parametro": "max_inclinacion_hombros",
+          "Recomendacion": "Torso estable."
+        },
+        {
+          "Parametro": "simetria_rodillas",
+          "Recomendacion": "Una rodilla rotó imperceptiblemente. Mantenga la tensión en ambas por igual."
+        }
+      ]
+    },
+    {
+      "rep_num": 7,
+      "inicio_seg": 20.0,
+      "fin_seg": 22.87,
+      "calidad": "Correcta",
+      "score": 94.47,
+      "recomendaciones": [
+        {
+          "Parametro": "simetria_rodillas",
+          "Recomendacion": "Una rodilla rotó imperceptiblemente. Mantenga la tensión en ambas por igual."
+        }
+      ]
+    },
+    {
+      "rep_num": 8,
+      "inicio_seg": 22.87,
+      "fin_seg": 25.83,
+      "calidad": "Correcta",
+      "score": 91.19,
+      "recomendaciones": [
+        {
+          "Parametro": "max_inclinacion_hombros",
+          "Recomendacion": "Torso estable."
+        },
+        {
+          "Parametro": "simetria_rodillas",
+          "Recomendacion": "Una rodilla rotó imperceptiblemente. Mantenga la tensión en ambas por igual."
+        }
+      ]
+    }
+  ]
+}

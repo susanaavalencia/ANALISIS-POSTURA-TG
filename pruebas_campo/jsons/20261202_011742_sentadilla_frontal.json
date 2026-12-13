@@ -1,0 +1,204 @@
+{
+  "video_url": "http://100.64.23.48:8000/static/video_in_5fb9213c_Postura_Overlay.mp4",
+  "video_url_negro": "http://100.64.23.48:8000/None",
+  "repeticiones": [
+    {
+      "rep_num": 1,
+      "inicio_seg": 1.23,
+      "fin_seg": 3.9,
+      "calidad": "Incorrecta",
+      "score": 42.19,
+      "recomendaciones": [
+        {
+          "Parametro": "max_inclinacion_hombros",
+          "Recomendacion": "Evite inclinarse hacia los lados."
+        },
+        {
+          "Parametro": "max_dif_altura_hombros",
+          "Recomendacion": "Un hombro está más alto que el otro (encogimiento). Baje los hombros y estabilice."
+        }
+      ]
+    },
+    {
+      "rep_num": 2,
+      "inicio_seg": 3.9,
+      "fin_seg": 6.63,
+      "calidad": "Incorrecta",
+      "score": 43.13,
+      "recomendaciones": [
+        {
+          "Parametro": "max_inclinacion_hombros",
+          "Recomendacion": "Evite inclinarse hacia los lados."
+        },
+        {
+          "Parametro": "max_dif_altura_hombros",
+          "Recomendacion": "Un hombro está más alto que el otro (encogimiento). Baje los hombros y estabilice."
+        }
+      ]
+    },
+    {
+      "rep_num": 3,
+      "inicio_seg": 6.63,
+      "fin_seg": 9.33,
+      "calidad": "Incorrecta",
+      "score": 39.63,
+      "recomendaciones": [
+        {
+          "Parametro": "max_inclinacion_hombros",
+          "Recomendacion": "Evite inclinarse hacia los lados."
+        },
+        {
+          "Parametro": "max_dif_altura_hombros",
+          "Recomendacion": "Un hombro está más alto que el otro (encogimiento). Baje los hombros y estabilice."
+        }
+      ]
+    },
+    {
+      "rep_num": 4,
+      "inicio_seg": 9.33,
+      "fin_seg": 11.97,
+      "calidad": "Correcta",
+      "score": 87.32,
+      "recomendaciones": [
+        {
+          "Parametro": "max_inclinacion_hombros",
+          "Recomendacion": "Torso estable."
+        },
+        {
+          "Parametro": "max_dif_altura_hombros",
+          "Recomendacion": "Se observa una leve diferencia de altura entre hombros."
+        }
+      ]
+    },
+    {
+      "rep_num": 5,
+      "inicio_seg": 11.97,
+      "fin_seg": 15.27,
+      "calidad": "Incorrecta",
+      "score": 35.99,
+      "recomendaciones": [
+        {
+          "Parametro": "max_inclinacion_hombros",
+          "Recomendacion": "Evite inclinarse hacia los lados."
+        },
+        {
+          "Parametro": "max_dif_altura_hombros",
+          "Recomendacion": "Un hombro está más alto que el otro (encogimiento). Baje los hombros y estabilice."
+        }
+      ]
+    },
+    {
+      "rep_num": 6,
+      "inicio_seg": 15.27,
+      "fin_seg": 18.87,
+      "calidad": "Incorrecta",
+      "score": 26.95,
+      "recomendaciones": [
+        {
+          "Parametro": "max_inclinacion_hombros",
+          "Recomendacion": "Evite inclinarse hacia los lados."
+        },
+        {
+          "Parametro": "max_dif_altura_hombros",
+          "Recomendacion": "Un hombro está más alto que el otro (encogimiento). Baje los hombros y estabilice."
+        },
+        {
+          "Parametro": "simetria_rodillas",
+          "Recomendacion": "Una rodilla colapsa más que la otra (valgo asimétrico). Evite compensaciones y empuje hacia afuera."
+        },
+        {
+          "Parametro": "max_dif_altura_rodillas",
+          "Recomendacion": "Una rodilla está cediendo. Controle la estabilidad de ambas rodillas."
+        }
+      ]
+    },
+    {
+      "rep_num": 7,
+      "inicio_seg": 18.87,
+      "fin_seg": 21.73,
+      "calidad": "Incorrecta",
+      "score": 31.99,
+      "recomendaciones": [
+        {
+          "Parametro": "simetria_hombros",
+          "Recomendacion": "Procure mantener ambos hombros alineados y el peso nivelado."
+        },
+        {
+          "Parametro": "max_inclinacion_hombros",
+          "Recomendacion": "Evite inclinarse hacia los lados."
+        },
+        {
+          "Parametro": "simetria_caderas",
+          "Recomendacion": "Mantenga la pelvis nivelada."
+        }
+      ]
+    },
+    {
+      "rep_num": 8,
+      "inicio_seg": 21.73,
+      "fin_seg": 25.27,
+      "calidad": "Incorrecta",
+      "score": 27.85,
+      "recomendaciones": [
+        {
+          "Parametro": "max_inclinacion_hombros",
+          "Recomendacion": "Evite inclinarse hacia los lados."
+        },
+        {
+          "Parametro": "simetria_rodillas",
+          "Recomendacion": "Una rodilla colapsa más que la otra (valgo asimétrico). Evite compensaciones y empuje hacia afuera."
+        },
+        {
+          "Parametro": "max_dif_altura_hombros",
+          "Recomendacion": "Un hombro está más alto que el otro (encogimiento). Baje los hombros y estabilice."
+        },
+        {
+          "Parametro": "max_dif_altura_rodillas",
+          "Recomendacion": "Una rodilla está cediendo. Controle la estabilidad de ambas rodillas."
+        }
+      ]
+    },
+    {
+      "rep_num": 9,
+      "inicio_seg": 25.27,
+      "fin_seg": 29.47,
+      "calidad": "Incorrecta",
+      "score": 35.12,
+      "recomendaciones": [
+        {
+          "Parametro": "max_dif_altura_hombros",
+          "Recomendacion": "Un hombro está más alto que el otro (encogimiento). Baje los hombros y estabilice."
+        },
+        {
+          "Parametro": "max_dif_altura_rodillas",
+          "Recomendacion": "Una rodilla está cediendo. Controle la estabilidad de ambas rodillas."
+        }
+      ]
+    },
+    {
+      "rep_num": 10,
+      "inicio_seg": 29.47,
+      "fin_seg": 31.63,
+      "calidad": "Incorrecta",
+      "score": 23.41,
+      "recomendaciones": [
+        {
+          "Parametro": "max_inclinacion_hombros",
+          "Recomendacion": "Evite inclinarse hacia los lados."
+        },
+        {
+          "Parametro": "simetria_rodillas",
+          "Recomendacion": "Una rodilla colapsa más que la otra (valgo asimétrico). Evite compensaciones y empuje hacia afuera."
+        },
+        {
+          "Parametro": "max_dif_altura_hombros",
+          "Recomendacion": "Un hombro está más alto que el otro (encogimiento). Baje los hombros y estabilice."
+        },
+        {
+          "Parametro": "simetria_caderas",
+          "Recomendacion": "Su cadera se está desplazando hacia un lado. Mantenga una posición simétrica de la pelvis."
+        }
+      ]
+    }
+  ]
+}

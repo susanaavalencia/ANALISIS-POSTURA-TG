@@ -1,0 +1,138 @@
+{
+  "video_url": "http://100.64.23.48:8000/static/video_in_a137caee_Postura_Overlay.mp4",
+  "video_url_negro": "http://100.64.23.48:8000/None",
+  "repeticiones": [
+    {
+      "rep_num": 1,
+      "inicio_seg": 1.8,
+      "fin_seg": 5.8,
+      "calidad": "Correcta",
+      "score": 92.22,
+      "recomendaciones": [
+        {
+          "Parametro": "angulo_min_cadera",
+          "Recomendacion": "Tenga cuidado con no relajar la cadera en el punto más bajo del movimiento."
+        }
+      ]
+    },
+    {
+      "rep_num": 2,
+      "inicio_seg": 5.8,
+      "fin_seg": 11.0,
+      "calidad": "Correcta",
+      "score": 87.46,
+      "recomendaciones": [
+        {
+          "Parametro": "angulo_min_cadera",
+          "Recomendacion": "Tenga cuidado con no relajar la cadera en el punto más bajo del movimiento."
+        },
+        {
+          "Parametro": "distancia_mano_rodilla",
+          "Recomendacion": "La barra se separó ligeramente de sus muslos/espinillas. Manténgala rozando el cuerpo."
+        }
+      ]
+    },
+    {
+      "rep_num": 3,
+      "inicio_seg": 11.0,
+      "fin_seg": 15.77,
+      "calidad": "Correcta",
+      "score": 83.76,
+      "recomendaciones": [
+        {
+          "Parametro": "angulo_min_cadera",
+          "Recomendacion": "Tenga cuidado con no relajar la cadera en el punto más bajo del movimiento."
+        },
+        {
+          "Parametro": "distancia_mano_rodilla",
+          "Recomendacion": "La barra se separó ligeramente de sus muslos/espinillas. Manténgala rozando el cuerpo."
+        }
+      ]
+    },
+    {
+      "rep_num": 4,
+      "inicio_seg": 15.77,
+      "fin_seg": 20.93,
+      "calidad": "Correcta",
+      "score": 91.43,
+      "recomendaciones": [
+        {
+          "Parametro": "angulo_min_cadera",
+          "Recomendacion": "Tenga cuidado con no relajar la cadera en el punto más bajo del movimiento."
+        }
+      ]
+    },
+    {
+      "rep_num": 5,
+      "inicio_seg": 20.93,
+      "fin_seg": 25.27,
+      "calidad": "Correcta",
+      "score": 86.41,
+      "recomendaciones": [
+        {
+          "Parametro": "angulo_min_cadera",
+          "Recomendacion": "Tenga cuidado con no relajar la cadera en el punto más bajo del movimiento."
+        },
+        {
+          "Parametro": "distancia_mano_rodilla",
+          "Recomendacion": "La barra se separó ligeramente de sus muslos/espinillas. Manténgala rozando el cuerpo."
+        }
+      ]
+    },
+    {
+      "rep_num": 6,
+      "inicio_seg": 25.27,
+      "fin_seg": 29.47,
+      "calidad": "Incorrecta",
+      "score": 32.18,
+      "recomendaciones": [
+        {
+          "Parametro": "angulo_min_rodilla",
+          "Recomendacion": "Está flexionando las rodillas en exceso (bajando demasiado). Controle la profundidad para proteger la articulación."
+        },
+        {
+          "Parametro": "angulo_min_cadera",
+          "Recomendacion": "Está inclinando el tronco demasiado hacia adelante (dominancia de cadera). Mantenga el pecho arriba."
+        },
+        {
+          "Parametro": "distancia_mano_rodilla",
+          "Recomendacion": "La barra está muy alejada de las piernas (alto riesgo lumbar). Manténgala raspando o muy pegada al cuerpo."
+        }
+      ]
+    },
+    {
+      "rep_num": 7,
+      "inicio_seg": 29.47,
+      "fin_seg": 34.63,
+      "calidad": "Incorrecta",
+      "score": 29.71,
+      "recomendaciones": [
+        {
+          "Parametro": "angulo_min_cadera",
+          "Recomendacion": "Está inclinando el tronco demasiado hacia adelante (dominancia de cadera). Mantenga el pecho arriba."
+        },
+        {
+          "Parametro": "distancia_mano_rodilla",
+          "Recomendacion": "La barra está muy alejada de las piernas (alto riesgo lumbar). Manténgala raspando o muy pegada al cuerpo."
+        }
+      ]
+    },
+    {
+      "rep_num": 8,
+      "inicio_seg": 34.63,
+      "fin_seg": 40.27,
+      "calidad": "Correcta",
+      "score": 85.05,
+      "recomendaciones": [
+        {
+          "Parametro": "angulo_min_cadera",
+          "Recomendacion": "Tenga cuidado con no relajar la cadera en el punto más bajo del movimiento."
+        },
+        {
+          "Parametro": "distancia_mano_rodilla",
+          "Recomendacion": "La barra se separó ligeramente de sus muslos/espinillas. Manténgala rozando el cuerpo."
+        }
+      ]
+    }
+  ]
+}

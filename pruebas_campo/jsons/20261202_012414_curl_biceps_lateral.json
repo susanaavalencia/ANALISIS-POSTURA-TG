@@ -1,0 +1,134 @@
+{
+  "video_url": "http://100.64.23.48:8000/static/video_in_fa8a3c21_Postura_Overlay.mp4",
+  "video_url_negro": "http://100.64.23.48:8000/None",
+  "repeticiones": [
+    {
+      "rep_num": 1,
+      "inicio_seg": 0.0,
+      "fin_seg": 2.53,
+      "calidad": "Correcta",
+      "score": 91.12,
+      "recomendaciones": [
+        {
+          "Parametro": "velocidad_media_codo",
+          "Recomendacion": "El ritmo fue un poco acelerado. Priorice sentir el músculo durante la bajada (fase excéntrica)."
+        }
+      ]
+    },
+    {
+      "rep_num": 2,
+      "inicio_seg": 2.53,
+      "fin_seg": 3.97,
+      "calidad": "Correcta",
+      "score": 88.94,
+      "recomendaciones": [
+        {
+          "Parametro": "velocidad_media_codo",
+          "Recomendacion": "El ritmo fue un poco acelerado. Priorice sentir el músculo durante la bajada (fase excéntrica)."
+        },
+        {
+          "Parametro": "distancia_media_codo_cadera",
+          "Recomendacion": "El movimiento está bien, mantenga esa firmeza."
+        }
+      ]
+    },
+    {
+      "rep_num": 3,
+      "inicio_seg": 3.97,
+      "fin_seg": 5.67,
+      "calidad": "Correcta",
+      "score": 88.69,
+      "recomendaciones": [
+        {
+          "Parametro": "rom_codo",
+          "Recomendacion": "Podría aumentar ligeramente el rango de movimiento del codo para una contracción completa."
+        },
+        {
+          "Parametro": "velocidad_media_codo",
+          "Recomendacion": "El ritmo fue un poco acelerado. Priorice sentir el músculo durante la bajada (fase excéntrica)."
+        }
+      ]
+    },
+    {
+      "rep_num": 4,
+      "inicio_seg": 5.67,
+      "fin_seg": 7.67,
+      "calidad": "Correcta",
+      "score": 90.3,
+      "recomendaciones": [
+        {
+          "Parametro": "velocidad_media_codo",
+          "Recomendacion": "El ritmo fue un poco acelerado. Priorice sentir el músculo durante la bajada (fase excéntrica)."
+        },
+        {
+          "Parametro": "distancia_media_codo_cadera",
+          "Recomendacion": "El movimiento está bien, mantenga esa firmeza."
+        }
+      ]
+    },
+    {
+      "rep_num": 5,
+      "inicio_seg": 7.67,
+      "fin_seg": 9.4,
+      "calidad": "Correcta",
+      "score": 91.75,
+      "recomendaciones": [
+        {
+          "Parametro": "velocidad_media_codo",
+          "Recomendacion": "El ritmo fue un poco acelerado. Priorice sentir el músculo durante la bajada (fase excéntrica)."
+        },
+        {
+          "Parametro": "distancia_media_codo_cadera",
+          "Recomendacion": "El movimiento está bien, mantenga esa firmeza."
+        }
+      ]
+    },
+    {
+      "rep_num": 6,
+      "inicio_seg": 9.4,
+      "fin_seg": 11.13,
+      "calidad": "Correcta",
+      "score": 86.89,
+      "recomendaciones": [
+        {
+          "Parametro": "velocidad_media_codo",
+          "Recomendacion": "El ritmo fue un poco acelerado. Priorice sentir el músculo durante la bajada (fase excéntrica)."
+        }
+      ]
+    },
+    {
+      "rep_num": 7,
+      "inicio_seg": 11.13,
+      "fin_seg": 12.93,
+      "calidad": "Correcta",
+      "score": 86.39,
+      "recomendaciones": [
+        {
+          "Parametro": "rom_codo",
+          "Recomendacion": "Casi hiperextiende el codo. Mantenga un control articular un poco más estricto al finalizar."
+        },
+        {
+          "Parametro": "velocidad_media_codo",
+          "Recomendacion": "El ritmo fue un poco acelerado. Priorice sentir el músculo durante la bajada (fase excéntrica)."
+        }
+      ]
+    },
+    {
+      "rep_num": 8,
+      "inicio_seg": 12.93,
+      "fin_seg": 14.77,
+      "calidad": "Correcta",
+      "score": 88.53,
+      "recomendaciones": [
+        {
+          "Parametro": "rom_codo",
+          "Recomendacion": "Podría aumentar ligeramente el rango de movimiento del codo para una contracción completa."
+        },
+        {
+          "Parametro": "velocidad_media_codo",
+          "Recomendacion": "El ritmo fue un poco acelerado. Priorice sentir el músculo durante la bajada (fase excéntrica)."
+        }
+      ]
+    }
+  ]
+}

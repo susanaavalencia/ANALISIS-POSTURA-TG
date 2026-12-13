@@ -1,0 +1,138 @@
+{
+  "video_url": "http://100.64.23.48:8000/static/video_in_adf18283_Postura_Overlay.mp4",
+  "video_url_negro": "http://100.64.23.48:8000/None",
+  "repeticiones": [
+    {
+      "rep_num": 1,
+      "inicio_seg": 0.0,
+      "fin_seg": 2.17,
+      "calidad": "Correcta",
+      "score": 93.01,
+      "recomendaciones": [
+        {
+          "Parametro": "simetria_munecas",
+          "Recomendacion": "Procure mantener una alineación más uniforme de las muñecas."
+        }
+      ]
+    },
+    {
+      "rep_num": 2,
+      "inicio_seg": 2.17,
+      "fin_seg": 3.63,
+      "calidad": "Correcta",
+      "score": 82.31,
+      "recomendaciones": [
+        {
+          "Parametro": "simetria_munecas",
+          "Recomendacion": "Procure mantener una alineación más uniforme de las muñecas."
+        },
+        {
+          "Parametro": "simetria_codos",
+          "Recomendacion": "Puede mejorar ligeramente la sincronización de los codos."
+        }
+      ]
+    },
+    {
+      "rep_num": 3,
+      "inicio_seg": 3.63,
+      "fin_seg": 5.13,
+      "calidad": "Correcta",
+      "score": 85.82,
+      "recomendaciones": [
+        {
+          "Parametro": "simetria_munecas",
+          "Recomendacion": "Procure mantener una alineación más uniforme de las muñecas."
+        },
+        {
+          "Parametro": "simetria_codos",
+          "Recomendacion": "Puede mejorar ligeramente la sincronización de los codos."
+        }
+      ]
+    },
+    {
+      "rep_num": 4,
+      "inicio_seg": 5.13,
+      "fin_seg": 6.63,
+      "calidad": "Correcta",
+      "score": 84.71,
+      "recomendaciones": [
+        {
+          "Parametro": "simetria_munecas",
+          "Recomendacion": "Procure mantener una alineación más uniforme de las muñecas."
+        },
+        {
+          "Parametro": "simetria_codos",
+          "Recomendacion": "Puede mejorar ligeramente la sincronización de los codos."
+        }
+      ]
+    },
+    {
+      "rep_num": 5,
+      "inicio_seg": 6.63,
+      "fin_seg": 8.27,
+      "calidad": "Correcta",
+      "score": 87.56,
+      "recomendaciones": [
+        {
+          "Parametro": "simetria_munecas",
+          "Recomendacion": "Procure mantener una alineación más uniforme de las muñecas."
+        },
+        {
+          "Parametro": "simetria_codos",
+          "Recomendacion": "Puede mejorar ligeramente la sincronización de los codos."
+        }
+      ]
+    },
+    {
+      "rep_num": 6,
+      "inicio_seg": 8.27,
+      "fin_seg": 9.77,
+      "calidad": "Correcta",
+      "score": 86.9,
+      "recomendaciones": [
+        {
+          "Parametro": "simetria_munecas",
+          "Recomendacion": "Procure mantener una alineación más uniforme de las muñecas."
+        },
+        {
+          "Parametro": "simetria_codos",
+          "Recomendacion": "Puede mejorar ligeramente la sincronización de los codos."
+        }
+      ]
+    },
+    {
+      "rep_num": 7,
+      "inicio_seg": 9.77,
+      "fin_seg": 11.23,
+      "calidad": "Correcta",
+      "score": 87.43,
+      "recomendaciones": [
+        {
+          "Parametro": "simetria_munecas",
+          "Recomendacion": "Procure mantener una alineación más uniforme de las muñecas."
+        },
+        {
+          "Parametro": "simetria_codos",
+          "Recomendacion": "Puede mejorar ligeramente la sincronización de los codos."
+        }
+      ]
+    },
+    {
+      "rep_num": 8,
+      "inicio_seg": 11.23,
+      "fin_seg": 12.73,
+      "calidad": "Correcta",
+      "score": 88.58,
+      "recomendaciones": [
+        {
+          "Parametro": "simetria_munecas",
+          "Recomendacion": "Procure mantener una alineación más uniforme de las muñecas."
+        },
+        {
+          "Parametro": "simetria_codos",
+          "Recomendacion": "Puede mejorar ligeramente la sincronización de los codos."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "video_url": "http://100.64.23.48:8000/static/video_in_6670ae4f_Postura_Overlay.mp4",
+  "video_url_negro": "http://100.64.23.48:8000/None",
+  "repeticiones": [
+    {
+      "rep_num": 1,
+      "inicio_seg": 0.4,
+      "fin_seg": 3.47,
+      "calidad": "Correcta",
+      "score": 93.79,
+      "recomendaciones": [
+        {
+          "Parametro": "angulo_min_rodilla",
+          "Recomendacion": "La ejecución es adecuada, pero podría limitar ligeramente la profundidad final para no forzar la articulación."
+        }
+      ]
+    },
+    {
+      "rep_num": 2,
+      "inicio_seg": 3.47,
+      "fin_seg": 7.4,
+      "calidad": "Correcta",
+      "score": 92.37,
+      "recomendaciones": [
+        {
+          "Parametro": "angulo_min_rodilla",
+          "Recomendacion": "La ejecución es adecuada, pero podría limitar ligeramente la profundidad final para no forzar la articulación."
+        }
+      ]
+    },
+    {
+      "rep_num": 3,
+      "inicio_seg": 7.4,
+      "fin_seg": 10.23,
+      "calidad": "Correcta",
+      "score": 92.95,
+      "recomendaciones": [
+        {
+          "Parametro": "angulo_min_rodilla",
+          "Recomendacion": "La ejecución es adecuada, pero podría limitar ligeramente la profundidad final para no forzar la articulación."
+        }
+      ]
+    },
+    {
+      "rep_num": 4,
+      "inicio_seg": 10.23,
+      "fin_seg": 13.53,
+      "calidad": "Correcta",
+      "score": 86.79,
+      "recomendaciones": [
+        {
+          "Parametro": "angulo_min_rodilla",
+          "Recomendacion": "La ejecución es adecuada, pero podría limitar ligeramente la profundidad final para no forzar la articulación."
+        },
+        {
+          "Parametro": "angulo_min_cadera",
+          "Recomendacion": "Tenga cuidado con no relajar la cadera en el punto más bajo del movimiento."
+        }
+      ]
+    },
+    {
+      "rep_num": 5,
+      "inicio_seg": 13.53,
+      "fin_seg": 16.77,
+      "calidad": "Correcta",
+      "score": 91.26,
+      "recomendaciones": [
+        {
+          "Parametro": "angulo_min_rodilla",
+          "Recomendacion": "La ejecución es adecuada, pero podría limitar ligeramente la profundidad final para no forzar la articulación."
+        }
+      ]
+    },
+    {
+      "rep_num": 6,
+      "inicio_seg": 16.77,
+      "fin_seg": 20.47,
+      "calidad": "Correcta",
+      "score": 88.11,
+      "recomendaciones": [
+        {
+          "Parametro": "angulo_min_rodilla",
+          "Recomendacion": "La ejecución es adecuada, pero podría limitar ligeramente la profundidad final para no forzar la articulación."
+        },
+        {
+          "Parametro": "distancia_mano_rodilla",
+          "Recomendacion": "La barra pasa muy cerca y puede golpear la rodilla. Suavice la trayectoria."
+        }
+      ]
+    },
+    {
+      "rep_num": 7,
+      "inicio_seg": 20.47,
+      "fin_seg": 24.1,
+      "calidad": "Correcta",
+      "score": 91.63,
+      "recomendaciones": [
+        {
+          "Parametro": "angulo_min_rodilla",
+          "Recomendacion": "La ejecución es adecuada, pero podría limitar ligeramente la profundidad final para no forzar la articulación."
+        }
+      ]
+    },
+    {
+      "rep_num": 8,
+      "inicio_seg": 24.1,
+      "fin_seg": 26.97,
+      "calidad": "Correcta",
+      "score": 92.24,
+      "recomendaciones": [
+        {
+          "Parametro": "angulo_min_rodilla",
+          "Recomendacion": "La ejecución es adecuada, pero podría limitar ligeramente la profundidad final para no forzar la articulación."
+        }
+      ]
+    }
+  ]
+}
