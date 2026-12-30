@@ -1,0 +1,63 @@
+{
+  "ejercicio": "peso muerto",
+  "vista": "lateral",
+  "calibracion_bio": {
+    "umbral_tau": 50.8207,
+    "usar_termino_cumplimiento": false,
+    "auc_s_global": 0.9433,
+    "auc_s_combinado": 0.9259,
+    "youden_j": 0.7929,
+    "mejor_modelo": "SVM",
+    "mejores_hiperparametros": {
+      "clf__C": 10,
+      "clf__gamma": 0.01,
+      "clf__kernel": "rbf"
+    },
+    "mcnemar_vs_bio": {
+      "ML_acierta_Bio_falla (b)": 30,
+      "ML_falla_Bio_acierta (c)": 4,
+      "p_value": 6e-06,
+      "diferencia_significativa_005": true
+    },
+    "holdout_3_sujetos": {
+      "TN": 27,
+      "FP": 3,
+      "FN": 0,
+      "TP": 30,
+      "Sensibilidad": 1.0,
+      "Especificidad": 0.9,
+      "F1_macro": 0.949874686716792,
+      "MCC": 0.9045340337332909,
+      "Balanced_Acc": 0.95,
+      "AUC_ROC": 0.9922222222222222
+    },
+    "top_5_importancia_permutacion": [
+      {
+        "Caracteristica": "distancia_mano_rodilla_valor",
+        "Caida_MCC_Mean": 0.1239,
+        "Caida_MCC_Std": 0.0347
+      },
+      {
+        "Caracteristica": "angulo_min_cadera_valor",
+        "Caida_MCC_Mean": 0.0666,
+        "Caida_MCC_Std": 0.0183
+      },
+      {
+        "Caracteristica": "distancia_mano_rodilla_desv_rel",
+        "Caida_MCC_Mean": 0.0331,
+        "Caida_MCC_Std": 0.0144
+      },
+      {
+        "Caracteristica": "distancia_mano_rodilla_desv_abs",
+        "Caida_MCC_Mean": 0.027,
+        "Caida_MCC_Std": 0.0142
+      },
+      {
+        "Caracteristica": "angulo_min_rodilla_valor",
+        "Caida_MCC_Mean": 0.0256,
+        "Caida_MCC_Std": 0.0157
+      }
+    ]
+  },
+  "selected_feature_indices": null
+}

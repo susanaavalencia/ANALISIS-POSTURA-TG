@@ -1,0 +1,128 @@
+
+######################################################################
+ ESCENARIO: SENTADILLA - FRONTAL
+######################################################################
+Datos: (40906, 49) | Repeticiones: 280 | Participantes: 14
+
+--> Ganador CV Anidada: Random Forest
+--> Hiperparámetros: {'clf__max_depth': 5, 'clf__min_samples_leaf': 1, 'clf__n_estimators': 200}
+--> McNemar vs Bio: {'ML_acierta_Bio_falla (b)': 32, 'ML_falla_Bio_acierta (c)': 3, 'p_value': 0.0, 'diferencia_significativa_005': True}
+--> Hold-Out 3 Sujetos: {'TN': 19, 'FP': 11, 'FN': 3, 'TP': 27, 'Sensibilidad': 0.9, 'Especificidad': 0.6333333333333333, 'F1_macro': 0.7624434389140271, 'MCC': 0.5533715710928597, 'Balanced_Acc': 0.7666666666666666, 'AUC_ROC': 0.9188888888888889}
+--> Top 5 Importancia Permutación:
+    * max_dif_altura_hombros_valor: 0.0096 ± 0.0067
+    * S_bio: 0.0054 ± 0.0045
+    * max_dif_altura_hombros_desv_abs: 0.0045 ± 0.0046
+    * max_dif_altura_hombros_cumple: 0.0036 ± 0.0045
+    * max_dif_altura_hombros_desv_rel: 0.0033 ± 0.0044
+
+######################################################################
+ ESCENARIO: SENTADILLA - LATERAL
+######################################################################
+Datos: (44189, 19) | Repeticiones: 280 | Participantes: 14
+
+--> Ganador CV Anidada: SVM
+--> Hiperparámetros: {'clf__C': 1, 'clf__gamma': 0.01, 'clf__kernel': 'rbf'}
+--> McNemar vs Bio: {'ML_acierta_Bio_falla (b)': 6, 'ML_falla_Bio_acierta (c)': 1, 'p_value': 0.125, 'diferencia_significativa_005': False}
+--> Hold-Out 3 Sujetos: {'TN': 30, 'FP': 0, 'FN': 0, 'TP': 30, 'Sensibilidad': 1.0, 'Especificidad': 1.0, 'F1_macro': 1.0, 'MCC': 1.0, 'Balanced_Acc': 1.0, 'AUC_ROC': 1.0}
+--> Top 5 Importancia Permutación:
+    * angulo_min_cadera_valor: 0.0224 ± 0.0142
+    * angulo_min_rodilla_desv_abs: 0.0102 ± 0.0056
+    * angulo_min_rodilla_desv_rel: 0.0089 ± 0.0055
+    * angulo_min_rodilla_valor: 0.0055 ± 0.0045
+    * angulo_min_cadera_cumple: 0.0052 ± 0.0041
+
+######################################################################
+ ESCENARIO: PESO MUERTO - FRONTAL
+######################################################################
+Datos: (46706, 53) | Repeticiones: 274 | Participantes: 14
+
+--> Ganador CV Anidada: SVM
+--> Hiperparámetros: {'clf__C': 1, 'clf__gamma': 0.01, 'clf__kernel': 'rbf'}
+--> McNemar vs Bio: {'ML_acierta_Bio_falla (b)': 15, 'ML_falla_Bio_acierta (c)': 1, 'p_value': 0.000519, 'diferencia_significativa_005': True}
+--> Hold-Out 3 Sujetos: {'TN': 24, 'FP': 5, 'FN': 1, 'TP': 29, 'Sensibilidad': 0.9666666666666667, 'Especificidad': 0.8275862068965517, 'F1_macro': 0.8975694444444444, 'MCC': 0.803542696718493, 'Balanced_Acc': 0.8971264367816092, 'AUC_ROC': 0.8804597701149426}
+--> Top 5 Importancia Permutación:
+    * max_dif_altura_manos_cumple: 0.0089 ± 0.0066
+    * max_dif_altura_manos_valor: 0.0065 ± 0.0046
+    * max_inclinacion_caderas_desv_rel: 0.0055 ± 0.0049
+    * max_inclinacion_barra_valor: 0.0055 ± 0.0049
+    * max_asimetria_brazos_desv_rel: 0.0048 ± 0.0049
+
+######################################################################
+ ESCENARIO: PESO MUERTO - LATERAL
+######################################################################
+Datos: (49122, 25) | Repeticiones: 280 | Participantes: 14
+
+--> Ganador CV Anidada: SVM
+--> Hiperparámetros: {'clf__C': 10, 'clf__gamma': 0.01, 'clf__kernel': 'rbf'}
+--> McNemar vs Bio: {'ML_acierta_Bio_falla (b)': 30, 'ML_falla_Bio_acierta (c)': 4, 'p_value': 6e-06, 'diferencia_significativa_005': True}
+--> Hold-Out 3 Sujetos: {'TN': 27, 'FP': 3, 'FN': 0, 'TP': 30, 'Sensibilidad': 1.0, 'Especificidad': 0.9, 'F1_macro': 0.949874686716792, 'MCC': 0.9045340337332909, 'Balanced_Acc': 0.95, 'AUC_ROC': 0.9922222222222222}
+--> Top 5 Importancia Permutación:
+    * distancia_mano_rodilla_valor: 0.1239 ± 0.0347
+    * angulo_min_cadera_valor: 0.0666 ± 0.0183
+    * distancia_mano_rodilla_desv_rel: 0.0331 ± 0.0144
+    * distancia_mano_rodilla_desv_abs: 0.027 ± 0.0142
+    * angulo_min_rodilla_valor: 0.0256 ± 0.0157
+
+######################################################################
+ ESCENARIO: CURL BICEPS - FRONTAL
+######################################################################
+Datos: (43391, 51) | Repeticiones: 280 | Participantes: 14
+
+--> Ganador CV Anidada: Random Forest
+--> Hiperparámetros: {'clf__max_depth': 5, 'clf__min_samples_leaf': 2, 'clf__n_estimators': 300}
+--> McNemar vs Bio: {'ML_acierta_Bio_falla (b)': 20, 'ML_falla_Bio_acierta (c)': 5, 'p_value': 0.004077, 'diferencia_significativa_005': True}
+--> Hold-Out 3 Sujetos: {'TN': 29, 'FP': 1, 'FN': 11, 'TP': 19, 'Sensibilidad': 0.6333333333333333, 'Especificidad': 0.9666666666666667, 'F1_macro': 0.7942857142857143, 'MCC': 0.6363961030678927, 'Balanced_Acc': 0.8, 'AUC_ROC': 0.9611111111111111}
+--> Top 5 Importancia Permutación:
+    * max_dif_altura_munecas_valor: 0.0176 ± 0.0104
+    * simetria_codos_valor: 0.0154 ± 0.0086
+    * simetria_codos_desv_rel: 0.0079 ± 0.0071
+    * max_dif_altura_munecas_desv_rel: 0.0054 ± 0.0065
+    * S_bio: 0.0049 ± 0.0082
+
+######################################################################
+ ESCENARIO: CURL BICEPS - LATERAL
+######################################################################
+Datos: (42151, 29) | Repeticiones: 280 | Participantes: 14
+
+--> Ganador CV Anidada: SVM
+--> Hiperparámetros: {'clf__C': 10, 'clf__gamma': 0.01, 'clf__kernel': 'rbf'}
+--> McNemar vs Bio: {'ML_acierta_Bio_falla (b)': 55, 'ML_falla_Bio_acierta (c)': 5, 'p_value': 0.0, 'diferencia_significativa_005': True}
+--> Hold-Out 3 Sujetos: {'TN': 25, 'FP': 5, 'FN': 2, 'TP': 28, 'Sensibilidad': 0.9333333333333333, 'Especificidad': 0.8333333333333334, 'F1_macro': 0.8830409356725146, 'MCC': 0.7705289916987292, 'Balanced_Acc': 0.8833333333333333, 'AUC_ROC': 0.8977777777777778}
+--> Top 5 Importancia Permutación:
+    * std_codo_hombro_valor: 0.077 ± 0.0169
+    * distancia_media_codo_hombro_valor: 0.0517 ± 0.0163
+    * velocidad_media_codo_desv_rel: 0.0043 ± 0.0047
+    * velocidad_media_codo_desv_abs: 0.004 ± 0.0046
+    * velocidad_media_codo_valor: 0.0028 ± 0.0043
+
+######################################################################
+ ESCENARIO: PRESS BANCA - FRONTAL
+######################################################################
+Datos: (47154, 33) | Repeticiones: 278 | Participantes: 14
+
+--> Ganador CV Anidada: SVM
+--> Hiperparámetros: {'clf__C': 1, 'clf__gamma': 0.01, 'clf__kernel': 'rbf'}
+--> McNemar vs Bio: {'ML_acierta_Bio_falla (b)': 49, 'ML_falla_Bio_acierta (c)': 3, 'p_value': 0.0, 'diferencia_significativa_005': True}
+--> Hold-Out 3 Sujetos: {'TN': 30, 'FP': 0, 'FN': 4, 'TP': 26, 'Sensibilidad': 0.8666666666666667, 'Especificidad': 1.0, 'F1_macro': 0.9330357142857143, 'MCC': 0.8744746321952062, 'Balanced_Acc': 0.9333333333333333, 'AUC_ROC': 0.9788888888888889}
+--> Top 5 Importancia Permutación:
+    * max_dif_altura_munecas_valor: 0.0798 ± 0.0229
+    * max_dif_altura_munecas_desv_abs: 0.0381 ± 0.0143
+    * max_dif_altura_munecas_desv_rel: 0.0375 ± 0.0151
+    * S_bio: 0.0159 ± 0.0131
+    * simetria_codos_valor: 0.0153 ± 0.0093
+
+######################################################################
+ ESCENARIO: PRESS BANCA - LATERAL
+######################################################################
+Datos: (41218, 30) | Repeticiones: 280 | Participantes: 14
+
+--> Ganador CV Anidada: Random Forest
+--> Hiperparámetros: {'clf__max_depth': 5, 'clf__min_samples_leaf': 2, 'clf__n_estimators': 200}
+--> McNemar vs Bio: {'ML_acierta_Bio_falla (b)': 81, 'ML_falla_Bio_acierta (c)': 7, 'p_value': 0.0, 'diferencia_significativa_005': True}
+--> Hold-Out 3 Sujetos: {'TN': 29, 'FP': 1, 'FN': 7, 'TP': 23, 'Sensibilidad': 0.7666666666666667, 'Especificidad': 0.9666666666666667, 'F1_macro': 0.8653198653198653, 'MCC': 0.7484551991837489, 'Balanced_Acc': 0.8666666666666667, 'AUC_ROC': 0.9255555555555556}
+--> Top 5 Importancia Permutación:
+    * desplazamiento_muneca_valor: 0.0102 ± 0.0051
+    * aceleracion_media_valor: 0.0093 ± 0.0055
+    * ratio_pecho_abdomen_desv_rel: 0.0081 ± 0.0055
+    * desplazamiento_muneca_desv_abs: 0.0081 ± 0.0028
+    * angulo_max_codo_desv_abs: 0.0078 ± 0.0031

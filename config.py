@@ -196,6 +196,8 @@ RECOMENDACIONES_LEVES = {
         "exceso": "El ritmo fue un poco acelerado. Priorice sentir el músculo durante la bajada (fase excéntrica).",
         "defecto": "El ritmo fue un poco pausado. Si le cuesta mucho, considere bajar ligeramente el peso."
     },
+    
+    #FRONTAL
 
     # --- SIMETRÍAS, ALTURAS E INCLINACIONES ---
     "simetria_hombros": {"exceso": "Se observa una levísima asimetría en los hombros. Intente mantenerlos parejos.", "defecto": "La ejecución es adecuada; procure alinear un poco mejor los hombros."},

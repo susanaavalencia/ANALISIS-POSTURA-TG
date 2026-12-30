@@ -1,0 +1,63 @@
+{
+  "ejercicio": "curl biceps",
+  "vista": "frontal",
+  "calibracion_bio": {
+    "umbral_tau": 58.5444,
+    "usar_termino_cumplimiento": false,
+    "auc_s_global": 0.9242,
+    "auc_s_combinado": 0.9127,
+    "youden_j": 0.7143,
+    "mejor_modelo": "Random Forest",
+    "mejores_hiperparametros": {
+      "clf__max_depth": 5,
+      "clf__min_samples_leaf": 2,
+      "clf__n_estimators": 300
+    },
+    "mcnemar_vs_bio": {
+      "ML_acierta_Bio_falla (b)": 20,
+      "ML_falla_Bio_acierta (c)": 5,
+      "p_value": 0.004077,
+      "diferencia_significativa_005": true
+    },
+    "holdout_3_sujetos": {
+      "TN": 29,
+      "FP": 1,
+      "FN": 11,
+      "TP": 19,
+      "Sensibilidad": 0.6333333333333333,
+      "Especificidad": 0.9666666666666667,
+      "F1_macro": 0.7942857142857143,
+      "MCC": 0.6363961030678927,
+      "Balanced_Acc": 0.8,
+      "AUC_ROC": 0.9611111111111111
+    },
+    "top_5_importancia_permutacion": [
+      {
+        "Caracteristica": "max_dif_altura_munecas_valor",
+        "Caida_MCC_Mean": 0.0176,
+        "Caida_MCC_Std": 0.0104
+      },
+      {
+        "Caracteristica": "simetria_codos_valor",
+        "Caida_MCC_Mean": 0.0154,
+        "Caida_MCC_Std": 0.0086
+      },
+      {
+        "Caracteristica": "simetria_codos_desv_rel",
+        "Caida_MCC_Mean": 0.0079,
+        "Caida_MCC_Std": 0.0071
+      },
+      {
+        "Caracteristica": "max_dif_altura_munecas_desv_rel",
+        "Caida_MCC_Mean": 0.0054,
+        "Caida_MCC_Std": 0.0065
+      },
+      {
+        "Caracteristica": "S_bio",
+        "Caida_MCC_Mean": 0.0049,
+        "Caida_MCC_Std": 0.0082
+      }
+    ]
+  },
+  "selected_feature_indices": null
+}

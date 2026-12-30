@@ -13,3 +13,7 @@ desktop.ini
 data/
 venv/
 static/
+
+data_anonimizados/
+landmarks_consolidados/
+__pycache__/

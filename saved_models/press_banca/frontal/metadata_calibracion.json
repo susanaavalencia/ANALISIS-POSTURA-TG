@@ -1,0 +1,63 @@
+{
+  "ejercicio": "press banca",
+  "vista": "frontal",
+  "calibracion_bio": {
+    "umbral_tau": 59.8106,
+    "usar_termino_cumplimiento": false,
+    "auc_s_global": 0.8889,
+    "auc_s_combinado": 0.8717,
+    "youden_j": 0.6691,
+    "mejor_modelo": "SVM",
+    "mejores_hiperparametros": {
+      "clf__C": 1,
+      "clf__gamma": 0.01,
+      "clf__kernel": "rbf"
+    },
+    "mcnemar_vs_bio": {
+      "ML_acierta_Bio_falla (b)": 49,
+      "ML_falla_Bio_acierta (c)": 3,
+      "p_value": 0.0,
+      "diferencia_significativa_005": true
+    },
+    "holdout_3_sujetos": {
+      "TN": 30,
+      "FP": 0,
+      "FN": 4,
+      "TP": 26,
+      "Sensibilidad": 0.8666666666666667,
+      "Especificidad": 1.0,
+      "F1_macro": 0.9330357142857143,
+      "MCC": 0.8744746321952062,
+      "Balanced_Acc": 0.9333333333333333,
+      "AUC_ROC": 0.9788888888888889
+    },
+    "top_5_importancia_permutacion": [
+      {
+        "Caracteristica": "max_dif_altura_munecas_valor",
+        "Caida_MCC_Mean": 0.0798,
+        "Caida_MCC_Std": 0.0229
+      },
+      {
+        "Caracteristica": "max_dif_altura_munecas_desv_abs",
+        "Caida_MCC_Mean": 0.0381,
+        "Caida_MCC_Std": 0.0143
+      },
+      {
+        "Caracteristica": "max_dif_altura_munecas_desv_rel",
+        "Caida_MCC_Mean": 0.0375,
+        "Caida_MCC_Std": 0.0151
+      },
+      {
+        "Caracteristica": "S_bio",
+        "Caida_MCC_Mean": 0.0159,
+        "Caida_MCC_Std": 0.0131
+      },
+      {
+        "Caracteristica": "simetria_codos_valor",
+        "Caida_MCC_Mean": 0.0153,
+        "Caida_MCC_Std": 0.0093
+      }
+    ]
+  },
+  "selected_feature_indices": null
+}

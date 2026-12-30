@@ -1,0 +1,63 @@
+{
+  "ejercicio": "sentadilla",
+  "vista": "frontal",
+  "calibracion_bio": {
+    "umbral_tau": 77.4215,
+    "usar_termino_cumplimiento": false,
+    "auc_s_global": 0.9274,
+    "auc_s_combinado": 0.9137,
+    "youden_j": 0.7071,
+    "mejor_modelo": "Random Forest",
+    "mejores_hiperparametros": {
+      "clf__max_depth": 5,
+      "clf__min_samples_leaf": 1,
+      "clf__n_estimators": 200
+    },
+    "mcnemar_vs_bio": {
+      "ML_acierta_Bio_falla (b)": 32,
+      "ML_falla_Bio_acierta (c)": 3,
+      "p_value": 0.0,
+      "diferencia_significativa_005": true
+    },
+    "holdout_3_sujetos": {
+      "TN": 19,
+      "FP": 11,
+      "FN": 3,
+      "TP": 27,
+      "Sensibilidad": 0.9,
+      "Especificidad": 0.6333333333333333,
+      "F1_macro": 0.7624434389140271,
+      "MCC": 0.5533715710928597,
+      "Balanced_Acc": 0.7666666666666666,
+      "AUC_ROC": 0.9188888888888889
+    },
+    "top_5_importancia_permutacion": [
+      {
+        "Caracteristica": "max_dif_altura_hombros_valor",
+        "Caida_MCC_Mean": 0.0096,
+        "Caida_MCC_Std": 0.0067
+      },
+      {
+        "Caracteristica": "S_bio",
+        "Caida_MCC_Mean": 0.0054,
+        "Caida_MCC_Std": 0.0045
+      },
+      {
+        "Caracteristica": "max_dif_altura_hombros_desv_abs",
+        "Caida_MCC_Mean": 0.0045,
+        "Caida_MCC_Std": 0.0046
+      },
+      {
+        "Caracteristica": "max_dif_altura_hombros_cumple",
+        "Caida_MCC_Mean": 0.0036,
+        "Caida_MCC_Std": 0.0045
+      },
+      {
+        "Caracteristica": "max_dif_altura_hombros_desv_rel",
+        "Caida_MCC_Mean": 0.0033,
+        "Caida_MCC_Std": 0.0044
+      }
+    ]
+  },
+  "selected_feature_indices": null
+}

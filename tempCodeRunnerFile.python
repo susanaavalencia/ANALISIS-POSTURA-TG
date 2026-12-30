@@ -1,183 +1,83 @@
-# video_processor.py
-import cv2
 import os
-import subprocess
-import numpy as np
+import glob
 import pandas as pd
-import mediapipe as mp
 
-mp_pose = mp.solutions.pose
-mp_drawing = mp.solutions.drawing_utils
+# 1. Configura la ruta de tu carpeta raíz donde están todas las subcarpetas con CSV
+CARPETA_RAIZ = r"F:\Univalle\Semestre 9\TG1\DATA_PROCESSED"  # <-- Ajusta si tus CSV están en otra ruta
+CARPETA_SALIDA = "landmarks_consolidados"
 
-def preprocess_frame(frame):
-    """
-    Aplica filtros de mejora (CLAHE, Sobel, Sharpen) al frame de entrada.
-    """
-    rgb = cv2.cvtColor(frame, cv2.COLOR_BGR2RGB)
-    rgb = cv2.bilateralFilter(rgb, 7, 60, 60)
+COLUMNAS_ESPERADAS = {"video", "frame", "landmark_id", "x", "y", "z", "visibility"}
 
-    # Ecualización CLAHE en el canal L
-    lab = cv2.cvtColor(rgb, cv2.COLOR_RGB2LAB)
-    l, a, b = cv2.split(lab)
-    clahe = cv2.createCLAHE(clipLimit=2.0, tileGridSize=(8, 8))
-    l = clahe.apply(l)
-    lab = cv2.merge([l, a, b])
-    rgb = cv2.cvtColor(lab, cv2.COLOR_LAB2RGB)
+EJERCICIOS = {
+    "Sentadilla": ["sentadilla"],
+    "Peso_Muerto": ["peso_muerto", "peso muerto", "pesomuerto"],
+    "Curl_Biceps": ["curl_biceps", "curl biceps", "curlbiceps", "curl"],
+    "Press_Banca": ["press_banca", "press banca", "pressbanca", "press"],
+}
 
-    # Detección de bordes Sobel
-    gray = cv2.cvtColor(rgb, cv2.COLOR_RGB2GRAY)
-    sobelx = cv2.Sobel(gray, cv2.CV_64F, 1, 0, ksize=5)
-    sobely = cv2.Sobel(gray, cv2.CV_64F, 0, 1, ksize=5)
-    edges = cv2.magnitude(sobelx, sobely)
-    edges = cv2.normalize(edges, None, 0, 255, cv2.NORM_MINMAX).astype("uint8")
-    edges_color = cv2.cvtColor(edges, cv2.COLOR_GRAY2RGB)
-    
-    # Superposición de bordes
-    rgb = cv2.addWeighted(rgb, 1.0, edges_color, 0.15, 0)
+VISTAS = {
+    "Frontal": ["frontal"],
+    "Lateral": ["lateral"],
+}
 
-    # Filtro de enfoque (Sharpen)
-    kernel_sharpen = np.array([
-        [-1, -1, -1],
-        [-1,  9, -1],
-        [-1, -1, -1]
-    ])
-    rgb = cv2.filter2D(rgb, -1, kernel_sharpen)
 
-    return rgb
+def clasificar_archivo(nombre_archivo):
+    nombre = nombre_archivo.lower()
+    ej_encontrado = None
+    vista_encontrada = None
 
-def optimize_video_ffmpeg(input_path, output_path):
-    """
-    Comprime y estandariza el video a 30fps usando FFmpeg.
-    Nota: Requiere tener FFmpeg instalado en las variables de entorno del sistema.
-    """
-    cmd_opt = [
-        "ffmpeg", "-y", "-i", input_path,
-        "-an", "-r", "30", "-b:v", "900k",
-        "-c:v", "libx264", "-preset", "fast",
-        output_path
-    ]
-    subprocess.run(cmd_opt, stdout=subprocess.DEVNULL, stderr=subprocess.STDOUT)
-    return output_path
+    for ej, palabras in EJERCICIOS.items():
+        if any(p in nombre for p in palabras):
+            ej_encontrado = ej
+            break
 
-# video_processor.py
-import cv2
-import os
-import subprocess
-import numpy as np
-import pandas as pd
-import mediapipe as mp
+    for vista, palabras in VISTAS.items():
+        if any(p in nombre for p in palabras):
+            vista_encontrada = vista
+            break
 
-# Inicialización compatible con MediaPipe 0.10.14
-mp_pose = mp.solutions.pose
-mp_drawing = mp.solutions.drawing_utils
+    if ej_encontrado and vista_encontrada:
+        return f"{ej_encontrado}_{vista_encontrada}"
+    return None
 
-def preprocess_frame(frame):
-    """
-    Aplica filtros de mejora (CLAHE, Sobel, Sharpen) al frame de entrada.
-    """
-    rgb = cv2.cvtColor(frame, cv2.COLOR_BGR2RGB)
-    rgb = cv2.bilateralFilter(rgb, 7, 60, 60)
 
-    lab = cv2.cvtColor(rgb, cv2.COLOR_RGB2LAB)
-    l, a, b = cv2.split(lab)
-    clahe = cv2.createCLAHE(clipLimit=2.0, tileGridSize=(8, 8))
-    l = clahe.apply(l)
-    lab = cv2.merge([l, a, b])
-    rgb = cv2.cvtColor(lab, cv2.COLOR_LAB2RGB)
+def main():
+    os.makedirs(CARPETA_SALIDA, exist_ok=True)
+    todos_csv = sorted(glob.glob(os.path.join(CARPETA_RAIZ, "**", "*.csv"), recursive=True))
+    print(f"Archivos .csv encontrados en total: {len(todos_csv)}")
 
-    gray = cv2.cvtColor(rgb, cv2.COLOR_RGB2GRAY)
-    sobelx = cv2.Sobel(gray, cv2.CV_64F, 1, 0, ksize=5)
-    sobely = cv2.Sobel(gray, cv2.CV_64F, 0, 1, ksize=5)
-    edges = cv2.magnitude(sobelx, sobely)
-    edges = cv2.normalize(edges, None, 0, 255, cv2.NORM_MINMAX).astype("uint8")
-    edges_color = cv2.cvtColor(edges, cv2.COLOR_GRAY2RGB)
-    
-    rgb = cv2.addWeighted(rgb, 1.0, edges_color, 0.15, 0)
+    grupos = {}
+    ignorados = 0
 
-    kernel_sharpen = np.array([
-        [-1, -1, -1],
-        [-1,  9, -1],
-        [-1, -1, -1]
-    ])
-    rgb = cv2.filter2D(rgb, -1, kernel_sharpen)
+    for ruta in todos_csv:
+        nombre = os.path.basename(ruta)
+        categoria = clasificar_archivo(nombre)
+        if categoria is None:
+            ignorados += 1
+            continue
 
-    return rgb
+        try:
+            # Leer solo el encabezado primero para validar que sea un CSV de landmarks
+            cols = set(pd.read_csv(ruta, nrows=0).columns)
+            if not COLUMNAS_ESPERADAS.issubset(cols):
+                ignorados += 1
+                continue
 
-def process_video_and_extract_csv(video_path, output_csv_path=None, generate_skeleton_video=False):
-    """
-    Procesa un video, aplica preprocesamiento, extrae landmarks con MediaPipe 0.10.14 
-    y retorna el DataFrame y la ruta del video renderizado.
-    """
-    video_name = os.path.basename(video_path)
-    cap = cv2.VideoCapture(video_path)
-    
-    fps = cap.get(cv2.CAP_PROP_FPS)
-    w = int(cap.get(cv2.CAP_PROP_FRAME_WIDTH))
-    h = int(cap.get(cv2.CAP_PROP_FRAME_HEIGHT))
-    
-    out_skeleton = None
-    tmp_skeleton_path = None
-    final_skeleton_path = None
+            df = pd.read_csv(ruta, usecols=["video", "frame", "landmark_id", "x", "y", "z", "visibility"])
+            grupos.setdefault(categoria, []).append(df)
+        except Exception as e:
+            print(f"⚠️ Error leyendo {nombre}: {e}")
+            ignorados += 1
 
-    if generate_skeleton_video:
-        tmp_skeleton_path = video_path.replace(".mp4", "_raw.mp4")
-        final_skeleton_path = video_path.replace(".mp4", "_Postura.mp4")
-        fourcc = cv2.VideoWriter_fourcc(*"mp4v")
-        out_skeleton = cv2.VideoWriter(tmp_skeleton_path, fourcc, fps, (w, h))
+    print(f"\nArchivos ignorados (no coinciden con ejercicio/vista o columnas): {ignorados}\n")
 
-    landmarks_data = []
-    frame_idx = 0
+    for categoria, lista_dfs in sorted(grupos.items()):
+        df_unido = pd.concat(lista_dfs, ignore_index=True)
+        ruta_salida = os.path.join(CARPETA_SALIDA, f"{categoria}.csv")
+        df_unido.to_csv(ruta_salida, index=False)
+        n_videos = df_unido["video"].nunique()
+        print(f"✅ {ruta_salida} -> {len(lista_dfs)} archivos ({n_videos} videos) | {len(df_unido):,} filas")
 
-    # Configuración estricta para la versión 0.10.x
-    with mp_pose.Pose(
-        static_image_mode=False,
-        model_complexity=1,
-        min_detection_confidence=0.5,
-        min_tracking_confidence=0.5
-    ) as pose:
 
-        while True:
-            ret, frame = cap.read()
-            if not ret:
-                break
-            
-            processed_frame = preprocess_frame(frame)
-            results = pose.process(processed_frame)
-            
-            if generate_skeleton_video:
-                black = np.zeros((h, w, 3), dtype=np.uint8)
-                if results.pose_landmarks:
-                    mp_drawing.draw_landmarks(black, results.pose_landmarks, mp_pose.POSE_CONNECTIONS)
-                out_skeleton.write(black)
-            
-            if results.pose_landmarks:
-                for landmark_id, landmark in enumerate(results.pose_landmarks.landmark):
-                    landmarks_data.append({
-                        "video": video_name,
-                        "frame": frame_idx,
-                        "landmark_id": landmark_id,
-                        "x": landmark.x,
-                        "y": landmark.y,
-                        "z": landmark.z
-                    })
-            frame_idx += 1
-
-    cap.release()
-    if out_skeleton:
-        out_skeleton.release()
-
-    if generate_skeleton_video and tmp_skeleton_path:
-        cmd_final = [
-            "ffmpeg", "-y", "-i", tmp_skeleton_path,
-            "-an", "-r", "30", "-b:v", "900k",
-            "-c:v", "libx264", "-preset", "fast",
-            final_skeleton_path
-        ]
-        subprocess.run(cmd_final, stdout=subprocess.DEVNULL, stderr=subprocess.STDOUT)
-        os.remove(tmp_skeleton_path)
-
-    df = pd.DataFrame(landmarks_data)
-    if output_csv_path and not df.empty:
-        df.to_csv(output_csv_path, index=False)
-        
-    return df, final_skeleton_path
+if __name__ == "__main__":
+    main()

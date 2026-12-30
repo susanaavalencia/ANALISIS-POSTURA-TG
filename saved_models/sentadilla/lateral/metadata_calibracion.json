@@ -1,0 +1,63 @@
+{
+  "ejercicio": "sentadilla",
+  "vista": "lateral",
+  "calibracion_bio": {
+    "umbral_tau": 36.2496,
+    "usar_termino_cumplimiento": false,
+    "auc_s_global": 0.94,
+    "auc_s_combinado": 0.9346,
+    "youden_j": 0.8571,
+    "mejor_modelo": "SVM",
+    "mejores_hiperparametros": {
+      "clf__C": 1,
+      "clf__gamma": 0.01,
+      "clf__kernel": "rbf"
+    },
+    "mcnemar_vs_bio": {
+      "ML_acierta_Bio_falla (b)": 6,
+      "ML_falla_Bio_acierta (c)": 1,
+      "p_value": 0.125,
+      "diferencia_significativa_005": false
+    },
+    "holdout_3_sujetos": {
+      "TN": 30,
+      "FP": 0,
+      "FN": 0,
+      "TP": 30,
+      "Sensibilidad": 1.0,
+      "Especificidad": 1.0,
+      "F1_macro": 1.0,
+      "MCC": 1.0,
+      "Balanced_Acc": 1.0,
+      "AUC_ROC": 1.0
+    },
+    "top_5_importancia_permutacion": [
+      {
+        "Caracteristica": "angulo_min_cadera_valor",
+        "Caida_MCC_Mean": 0.0224,
+        "Caida_MCC_Std": 0.0142
+      },
+      {
+        "Caracteristica": "angulo_min_rodilla_desv_abs",
+        "Caida_MCC_Mean": 0.0102,
+        "Caida_MCC_Std": 0.0056
+      },
+      {
+        "Caracteristica": "angulo_min_rodilla_desv_rel",
+        "Caida_MCC_Mean": 0.0089,
+        "Caida_MCC_Std": 0.0055
+      },
+      {
+        "Caracteristica": "angulo_min_rodilla_valor",
+        "Caida_MCC_Mean": 0.0055,
+        "Caida_MCC_Std": 0.0045
+      },
+      {
+        "Caracteristica": "angulo_min_cadera_cumple",
+        "Caida_MCC_Mean": 0.0052,
+        "Caida_MCC_Std": 0.0041
+      }
+    ]
+  },
+  "selected_feature_indices": null
+}
